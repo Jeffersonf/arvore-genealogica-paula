@@ -1,0 +1,451 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Árvore Genealógica — Jefferson Felipe da Silva Goveia de Paula</title>
+<style>
+  :root[data-theme="dark"] {
+    --bg:#0b0f17; --bg2:#111827; --card:#161f30; --card-hover:#1d283d;
+    --border:#26334a; --text:#f1f5f9; --muted:#94a3b8;
+    --pat:#3b82f6; --pat-bg:rgba(59,130,246,0.12);
+    --mat:#f59e0b; --mat-bg:rgba(245,158,11,0.11);
+    --pro:#a855f7; --pro-bg:rgba(168,85,247,0.14);
+    --ok:#10b981; --part:#38bdf8; --cold:#64748b; --live:#c084fc;
+    --line:#3b4b66; --shadow:0 8px 24px rgba(0,0,0,0.45);
+  }
+  :root[data-theme="light"] {
+    --bg:#f4f1ea; --bg2:#ffffff; --card:#ffffff; --card-hover:#f8fafc;
+    --border:#dfd9cc; --text:#1e293b; --muted:#64748b;
+    --pat:#2563eb; --pat-bg:rgba(37,99,235,0.07);
+    --mat:#b45309; --mat-bg:rgba(217,119,6,0.08);
+    --pro:#7e22ce; --pro-bg:rgba(126,34,206,0.08);
+    --ok:#059669; --part:#0284c7; --cold:#64748b; --live:#7e22ce;
+    --line:#b8b0a0; --shadow:0 4px 16px rgba(30,41,59,0.08);
+  }
+  * { box-sizing:border-box; }
+  body {
+    margin:0; font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+    background:var(--bg); color:var(--text); display:flex; flex-direction:column; height:100dvh; overflow:hidden;
+  }
+  header {
+    padding:14px 20px; background:var(--bg2); border-bottom:1px solid var(--border);
+    display:flex; flex-direction:column; gap:10px; z-index:10;
+  }
+  .top-row { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+  .brand { display:flex; align-items:center; gap:10px; }
+  .crest {
+    width:34px; height:34px; border-radius:10px; display:grid; place-items:center;
+    background:linear-gradient(135deg,var(--pat),var(--mat)); color:#fff; font-weight:700; font-size:15px;
+  }
+  h1 { margin:0; font-size:17px; font-weight:700; letter-spacing:-0.01em; }
+  .subtitle { font-size:12px; color:var(--muted); }
+  .stats-bar { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .pill {
+    font-size:11px; padding:3px 9px; border-radius:99px; border:1px solid var(--border);
+    background:var(--bg); color:var(--muted); display:inline-flex; align-items:center; gap:5px;
+  }
+  .pill b { color:var(--text); }
+  .dot { width:7px; height:7px; border-radius:50%; display:inline-block; }
+
+  .controls { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  .seg {
+    display:inline-flex; background:var(--bg); border:1px solid var(--border); border-radius:8px; padding:2px;
+  }
+  .seg button {
+    border:0; background:transparent; color:var(--muted); padding:5px 10px; border-radius:6px;
+    font-size:12px; font-weight:600; cursor:pointer;
+  }
+  .seg button.active { background:var(--card); color:var(--text); box-shadow:0 1px 4px rgba(0,0,0,0.2); }
+  input[type="search"], select, button.btn {
+    background:var(--bg); color:var(--text); border:1px solid var(--border); border-radius:8px;
+    padding:6px 10px; font-size:12px; outline:none;
+  }
+  input[type="search"] { width:210px; }
+  input[type="search"]:focus { border-color:var(--pat); }
+  button.btn { cursor:pointer; font-weight:500; }
+  button.btn:hover { border-color:var(--pat); }
+  .legend { display:flex; gap:10px; font-size:11px; color:var(--muted); margin-left:auto; align-items:center; }
+  .legend span { display:inline-flex; align-items:center; gap:4px; }
+
+  main { display:flex; flex:1; min-height:0; position:relative; }
+  .view-pane { flex:1; min-width:0; overflow:auto; padding:20px; position:relative; }
+  .hidden { display:none !important; }
+
+  /* 1. HORIZONTAL PEDIGREE GRAPH */
+  #graph-pane { cursor:grab; --gap:42px; --elbow:2px solid var(--line); }
+  #graph-pane.dragging { cursor:grabbing; user-select:none; }
+  .graph-root { width:max-content; transform-origin:0 0; }
+  .graph ul.branch { list-style:none; margin:0; padding:0; }
+  .graph li.node { display:flex; position:relative; gap:var(--gap); margin:0; align-items:flex-start; }
+  .graph li.node + li.node { margin-top:24px; }
+  .g-card {
+    width:264px; min-height:94px; padding:10px 12px; border-radius:10px;
+    background:var(--card); border:1px solid var(--border); box-shadow:var(--shadow);
+    cursor:pointer; position:relative; display:flex; flex-direction:column; gap:4px;
+    transition:transform .12s ease, border-color .12s ease;
+  }
+  .g-card:hover { transform:translateY(-1px); background:var(--card-hover); }
+  .g-card.active { outline:2px solid var(--pat); }
+  .g-card[data-line="paternal"] { border-left:4px solid var(--pat); background:linear-gradient(145deg, var(--card), var(--pat-bg)); }
+  .g-card[data-line="maternal"] { border-left:4px solid var(--mat); background:linear-gradient(145deg, var(--card), var(--mat-bg)); }
+  .g-card[data-line="proband"]  { border-left:4px solid var(--pro); background:linear-gradient(145deg, var(--card), var(--pro-bg)); }
+
+  .g-head { display:flex; align-items:center; gap:9px; }
+  .avatar {
+    width:36px; height:36px; border-radius:50%; object-fit:cover; flex-shrink:0;
+    border:1.5px solid var(--border); background:var(--bg);
+  }
+  .avatar-ph {
+    width:36px; height:36px; border-radius:50%; flex-shrink:0; display:grid; place-items:center;
+    font-size:11px; font-weight:700; color:var(--muted); background:var(--bg); border:1px solid var(--border);
+  }
+  .g-title { font-weight:700; font-size:13px; line-height:1.25; }
+  .g-sub { font-size:11px; color:var(--muted); display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+  .g-place { font-size:11px; color:var(--muted); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .g-foot { display:flex; align-items:center; justify-content:space-between; margin-top:auto; padding-top:3px; font-size:11px; color:var(--muted); }
+  .pid-tag { font-family:ui-monospace,Menlo,monospace; font-size:10px; padding:1px 5px; border-radius:4px; background:var(--bg); border:1px solid var(--border); }
+  .toggle-btn {
+    width:22px; height:22px; border-radius:50%; border:1px solid var(--border);
+    background:var(--bg2); color:var(--text); display:grid; place-items:center; font-size:12px; cursor:pointer;
+  }
+  .toggle-btn:hover { border-color:var(--pat); }
+
+  .graph [data-parent] > li::before, .graph [data-parent] > li + li::after {
+    content:""; position:absolute; right:100%; top:46px; width:var(--gap); border-top:var(--elbow);
+  }
+  .graph [data-parent] > li:first-child:not(:only-child)::after {
+    content:""; position:absolute; top:46px; right:calc(100% + 20px); width:20px;
+    height:calc(100% + 18px); border-top:var(--elbow); border-right:var(--elbow); border-radius:0 10px 0 0;
+  }
+  .graph [data-parent] > li + li::before { display:none; }
+  .graph [data-parent] > li + li::after {
+    top:36px; height:10px; width:20px; border:0; border-left:var(--elbow); border-bottom:var(--elbow); border-radius:0 0 0 10px;
+  }
+
+  /* 2. ORGANIZED BY GENERATION / LINEAGE VIEW */
+  .gen-group { margin-bottom:24px; }
+  .gen-header {
+    display:flex; align-items:center; justify-content:space-between; padding:8px 12px;
+    background:var(--bg2); border:1px solid var(--border); border-radius:10px; margin-bottom:12px; cursor:pointer;
+  }
+  .gen-header h2 { margin:0; font-size:14px; font-weight:700; display:flex; align-items:center; gap:8px; }
+  .gen-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(260px, 1fr)); gap:10px; }
+  .gen-grid .g-card { width:100%; }
+
+  /* 3. TABLE VIEW */
+  table { width:100%; border-collapse:collapse; background:var(--bg2); border:1px solid var(--border); border-radius:10px; overflow:hidden; font-size:13px; }
+  th, td { text-align:left; padding:9px 12px; border-bottom:1px solid var(--border); }
+  th { font-size:11px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); background:var(--bg); }
+  tr:hover td { background:var(--card-hover); cursor:pointer; }
+
+  /* DETAIL DRAWER */
+  #detail {
+    width:min(410px, 100%); background:var(--bg2); border-left:1px solid var(--border);
+    padding:20px; overflow:auto; z-index:20; box-shadow:-8px 0 24px rgba(0,0,0,0.3);
+  }
+  .d-top { display:flex; gap:12px; align-items:center; margin-bottom:12px; }
+  .d-avatar { width:58px; height:58px; border-radius:12px; object-fit:cover; border:1px solid var(--border); }
+  .d-close { float:right; background:var(--bg); border:1px solid var(--border); color:var(--text); border-radius:8px; width:30px; height:30px; cursor:pointer; font-size:16px; }
+  .sec { margin-top:14px; }
+  .sec h3 { margin:0 0 6px; font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); }
+  .box { background:var(--bg); border:1px solid var(--border); border-radius:8px; padding:10px 12px; font-size:13px; line-height:1.5; }
+  .rel-link { color:var(--part); text-decoration:none; cursor:pointer; font-weight:500; }
+  .rel-link:hover { text-decoration:underline; }
+  .fs-btn {
+    display:inline-block; margin-top:8px; padding:6px 10px; border-radius:7px; font-size:12px; font-weight:600;
+    background:var(--pat-bg); color:var(--pat); border:1px solid var(--pat); text-decoration:none;
+  }
+
+  .dimmed { opacity:0.2; }
+  @media (max-width:768px) {
+    header { padding:10px 12px; }
+    h1 { font-size:15px; }
+    .legend { display:none; }
+    input[type="search"] { width:100%; }
+    #detail { position:absolute; inset:0; width:100%; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="top-row">
+    <div class="brand">
+      <div class="crest">JP</div>
+      <div>
+        <h1>Árvore Genealógica — Jefferson Felipe da Silva Goveia de Paula</h1>
+        <div class="subtitle">Sudoeste Paulista (Itapeva / Guapiara / Capão Bonito, SP) &amp; Castelo de Paiva, Aveiro, Portugal</div>
+      </div>
+    </div>
+    <div class="stats-bar" id="stats-bar"></div>
+  </div>
+  <div class="controls">
+    <div class="seg" role="tablist">
+      <button id="tab-gens" onclick="setView('gens')">Por Geração</button>
+      <button id="tab-graph" onclick="setView('graph')">Árvore Visual</button>
+      <button id="tab-table" onclick="setView('table')">Tabela</button>
+    </div>
+    <input type="search" id="q" placeholder="Buscar nome, cidade, ano, ID..." />
+    <select id="line-filter">
+      <option value="">Todas as linhas</option>
+      <option value="paternal">Linha Paterna (Paula / Chrispiniano)</option>
+      <option value="maternal">Linha Materna (Goveia / Nicácio)</option>
+    </select>
+    <div id="graph-ctrls" style="display:flex;gap:5px;align-items:center;">
+      <button class="btn" onclick="expandAll(true)">Expandir</button>
+      <button class="btn" onclick="expandAll(false)">Recolher G5+</button>
+      <button class="btn" onclick="zoomBy(1/1.18)">−</button>
+      <button class="btn" id="scale-btn" onclick="fitGraph()">Ajustar</button>
+      <button class="btn" onclick="zoomBy(1.18)">+</button>
+    </div>
+    <button class="btn" onclick="toggleTheme()" id="theme-btn">☀ Claro</button>
+    <span id="match-count" style="font-size:12px;color:var(--muted)"></span>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--pat)"></i>Paterna</span>
+      <span><i class="dot" style="background:var(--mat)"></i>Materna</span>
+      <span><i class="dot" style="background:var(--ok)"></i>Completa</span>
+      <span><i class="dot" style="background:var(--part)"></i>Parcial</span>
+    </div>
+  </div>
+</header>
+<main>
+  <div id="gens-pane" class="view-pane hidden"></div>
+  <div id="graph-pane" class="view-pane graph"></div>
+  <div id="table-pane" class="view-pane hidden"></div>
+  <aside id="detail" class="hidden"></aside>
+</main>
+<script>
+const DATA = {"stats":{"generatedAt":"2026-12-25T03:10:48.585Z","totalNodes":61,"maxGeneration":8,"byStatus":{"living":4,"partial":20,"complete":7,"cold":30},"byConfidence":{"high":14,"medium":47},"byGeneration":{"1":1,"2":2,"3":4,"4":8,"5":16,"6":5,"7":9,"8":16},"terminalLeafCount":30,"nonColdLeaves":[],"brokenDeps":[]},"nodes":[{"id":"A-1","ahn":1,"gen":1,"line":"proband","relation":"Probando","title":"Jefferson Felipe da Silva Goveia de Paula","status":"living","confidence":"high","childId":null,"parentIds":["A-2","A-3"],"summary":"Proband (living). FamilySearch ID G852-VY4 (private/living). Son of José Aparecido de Paula (A-2) and Marli da Silva Goveia (A-3). Family geographically anchored in Itapeva, São Paulo, Brazil (historically Faxina until 1938).","warm":"","fsPid":"G852-VY4","lifespan":"Vivo(a)","place":"Itapeva (Sudoeste Paulista), SP","portrait":null},{"id":"A-2","ahn":2,"gen":2,"line":"paternal","relation":"Pai","title":"José Aparecido de Paula","status":"living","confidence":"high","childId":"A-1","parentIds":["A-4","A-5"],"summary":"Father of proband A-1. Son of Sebastião de Paula (A-4) and Maria dos Santos (A-5). Treated as living with minimal private details.","warm":"","fsPid":null,"lifespan":"Vivo(a)","place":"","portrait":null},{"id":"A-3","ahn":3,"gen":2,"line":"maternal","relation":"Mãe","title":"Marli da Silva Goveia","status":"living","confidence":"high","childId":"A-1","parentIds":["A-6","A-7"],"summary":"Mother of proband A-1. Daughter of Adelino da Silva Goveia (A-6) and Elza Isaura da Silva (A-7). Geographically anchored in Itapeva, SP. Treated as living with minimal private details.","warm":"","fsPid":null,"lifespan":"Vivo(a)","place":"Itapeva (Sudoeste Paulista), SP","portrait":null},{"id":"A-4","ahn":4,"gen":3,"line":"paternal","relation":"Avô Paterno","title":"Sebastião de Paula","status":"partial","confidence":"medium","childId":"A-2","parentIds":["A-8","A-9"],"summary":"Avô paterno (1910–1968). Filho de José de Paula (A-8) e Joana Maria da Cruz (A-9); casado com Maria dos Santos P... (A-5). Âncora regional: Itapeva (Faxina) / Sudoeste Paulista, SP.","warm":"Obtain 7-char FamilySearch PID from logged-in tree G852-VY4, or request Certidão de Inteiro Teor (marriage/death) at Cartório de Registro Civil de Itapeva/SP (CNS 11.585-7) or registrocivil.org.br.","fsPid":null,"lifespan":"1910–1968","place":"Itapeva (Sudoeste Paulista), SP","portrait":null},{"id":"A-5","ahn":5,"gen":3,"line":"paternal","relation":"Avó Paterna","title":"Maria dos Santos P...","status":"partial","confidence":"medium","childId":"A-2","parentIds":["A-10","A-11"],"summary":"Avó paterna (1928–2014). Filha de Firmino Chrispiniano (A-10) e Francelina Alfredo (A-11); casada com Sebastião de Paula (A-4). Âncora regional: Itapeva / Capão Bonito / Buri, SP.","warm":"Obtain 7-char FamilySearch PID from logged-in tree G852-VY4, or request Certidão de Inteiro Teor (marriage with Sebastião de Paula / birth of A-2) in Itapeva, Capão Bonito, Buri, or Guapiara, SP.","fsPid":null,"lifespan":"1928–2014","place":"Itapeva (Sudoeste Paulista), SP","portrait":null},{"id":"A-6","ahn":6,"gen":3,"line":"maternal","relation":"Avô Materno","title":"Adelino da Silva Goveia","status":"partial","confidence":"medium","childId":"A-3","parentIds":["A-12","A-13"],"summary":"Avô materno (1932–Falecido). Variantes: Goveia / Gouveia / Gouvêa. Filho de José da Silva Gouveia (A-12) e Celeste Marques (A-13); casado com Elza Isaura da Silva (A-7). Âncora regional: Itapeva, SP.","warm":"Obtain 7-char FamilySearch PID from logged-in tree G852-VY4; search CNF Brasil (falecidosnobrasil.org.br) and Cartório de Registro Civil de Itapeva/SP (CNS 11.585-7) under Goveia/Gouveia/Gouvêa.","fsPid":null,"lifespan":"1932–Falecido","place":"Itapeva (Sudoeste Paulista), SP","portrait":null},{"id":"A-7","ahn":7,"gen":3,"line":"maternal","relation":"Avó Materna","title":"Elza Isaura da Silva","status":"living","confidence":"medium","childId":"A-3","parentIds":["A-14","A-15"],"summary":"Avó materna (nasc. 1941, marcada como VIVA no FamilySearch). Filha de Pedro Nicácio da Silva (A-14) e Maria Isaura da Silva (A-15); casada com Adelino da Silva Goveia (A-6). Dados privados omitidos.","warm":"Obtain 7-char FamilySearch PID from logged-in tree G852-VY4, or marriage record with Adelino da Silva Goveia at Cartório de Registro Civil de Itapeva/SP (CNS 11.585-7).","fsPid":null,"lifespan":"1941–Viva","place":"","portrait":null},{"id":"A-8","ahn":8,"gen":4,"line":"paternal","relation":"Bisavô Paterno","title":"José de Paula","status":"partial","confidence":"medium","childId":"A-4","parentIds":["A-16","A-17"],"summary":"Paternal great-grandfather (father of Sebastião de Paula A-4). Married to Joana Maria da Cruz (A-9). Confirmed via uploaded FamilySearch pedigree screenshot (G852-VY4), which displays an upward parent arrow (^) confirming Gen 5 parents (A-16/A-17) exist in the logged-in FamilySearch Tree. Not publicly indexed on ancestors.familysearch.org by name search; regional anchor Sudoeste Paulista (Itapeva/Faxina, SP).","warm":"Copy 7-char FamilySearch PID for A-8 and expand (^) parent arrow for A-16/A-17 from logged-in tree G852-VY4; or search FamilySearch \"Brasil, São Paulo, Registro Civil, 1925-2023\" and Catholic records for Paróquia Sant'Ana de Itapeva/Faxina.","fsPid":null,"lifespan":"","place":"Itapeva (Sudoeste Paulista), SP","portrait":null},{"id":"A-9","ahn":9,"gen":4,"line":"paternal","relation":"Bisavó Paterna","title":"Joana Maria da Cruz","status":"partial","confidence":"medium","childId":"A-4","parentIds":["A-18","A-19"],"summary":"Paternal great-grandmother (mother of Sebastião de Paula A-4). Married to José de Paula (A-8). Confirmed via uploaded FamilySearch pedigree screenshot (G852-VY4), which displays an upward parent arrow (^) confirming Gen 5 parents (A-18/A-19) exist in the logged-in FamilySearch Tree. Excluded homonyms: GG98-SR5 (Santa Isabel/Arujá SP, m. Higino Rodrigues de Ávila), L6PL-X3S (BA), LV1H-TY6 (BA).","warm":"Copy 7-char FamilySearch PID for A-9 and expand (^) parent arrow for A-18/A-19 from logged-in tree G852-VY4; or search Itapeva/Faxina SP civil & parish records.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-10","ahn":10,"gen":4,"line":"paternal","relation":"Bisavô Paterno","title":"Firmino Chrispiniano","status":"partial","confidence":"medium","childId":"A-5","parentIds":["A-20","A-21"],"summary":"Paternal great-grandfather (father of Maria dos Santos A-5). Shown as \"Firmino Chrispinia...\" on uploaded FamilySearch pedigree screenshot (G852-VY4), married to Francelina Alfredo (A-11). Displays upward parent arrow (^) confirming Gen 5 parents (A-20/A-21) exist in the logged-in FamilySearch Tree. Note: same-region homonym Firmino Chrispiniano Rodrigues (G8RY-MRL, b. 1884 Capão Bonito SP, m. Idalina Vaz Vieira in Buri SP) was explicitly rejected due to different spouse/children, though it confirms a Chrispiniano family cluster in Capão Bonito/Buri/Itapeva SP.","warm":"Copy 7-char FamilySearch PID for A-10 and expand (^) parent arrow for A-20/A-21 from logged-in tree G852-VY4; check civil records in Capão Bonito, Buri, and Itapeva SP.","fsPid":null,"lifespan":"","place":"Itapeva (Sudoeste Paulista), SP","portrait":null},{"id":"A-11","ahn":11,"gen":4,"line":"paternal","relation":"Bisavó Paterna","title":"Francelina Alfredo","status":"partial","confidence":"medium","childId":"A-5","parentIds":["A-22","A-23"],"summary":"Paternal great-grandmother (mother of Maria dos Santos A-5). Married to Firmino Chrispiniano (A-10). Confirmed via uploaded FamilySearch pedigree screenshot (G852-VY4), which displays an upward parent arrow (^) confirming Gen 5 parents (A-22/A-23) exist in the logged-in FamilySearch Tree. Excluded homonyms: L8W8-GK9 (Francelina Pereira de Araújo, MA/TO), Profª Francelina Franco (Buri SP).","warm":"Copy 7-char FamilySearch PID for A-11 and expand (^) parent arrow for A-22/A-23 from logged-in tree G852-VY4; check civil & church records in Capão Bonito, Buri, and Itapeva SP.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-12","ahn":12,"gen":4,"line":"maternal","relation":"Bisavô Materno","title":"José da Silva Gouveia","status":"complete","confidence":"high","childId":"A-6","parentIds":["A-24","A-25"],"summary":"Bisavô materno (FS PID: GDCZ-MNP). Nascido em 23 nov 1910 em Santa Marinha, Vila Nova de Gaia, Porto, Portugal; filho de Evaristo da Silva Gouvea (A-24, GZZS-9G8) e Arminda Joaquina Nunes (A-25, GDCW-54B). Imigrou para São Paulo, Brasil em 1920. Casou-se com Celeste Marques (A-13, 1914–1995) em 31 jan 1931 em Faxina (Itapeva), São Paulo (5 filhos listados, incluindo Adelino da Silva Goveia A-6). Faleceu em 19 jul 1988 em Itapeva, São Paulo, onde foi sepultado. 19 fontes no FamilySearch.","warm":"Copy 7-char FamilySearch PID for A-12 and expand (^) parent arrow for A-24/A-25 from logged-in tree G852-VY4; search FamilySearch SP civil/church records for Itapeva (Faxina) and CNF Brasil under Goveia/Gouveia/Gouvêa.","fsPid":"GDCZ-MNP","lifespan":"1910–1988","place":"Itapeva (Sudoeste Paulista), SP","portrait":null},{"id":"A-13","ahn":13,"gen":4,"line":"maternal","relation":"Bisavó Materna","title":"Celeste Marques","status":"partial","confidence":"high","childId":"A-6","parentIds":["A-26","A-27"],"summary":"Bisavó materna (1914–1995). Filha de José Marques (A-26) e Alzira de Jesus Pereira (A-27). Casou-se com José da Silva Gouvea (A-12, GDCZ-MNP) em 31 jan 1931 em Faxina (Itapeva), São Paulo, Brasil.","warm":"Copy 7-char FamilySearch PID for A-13 and expand (^) parent arrow for A-26/A-27 from logged-in tree G852-VY4; search FamilySearch SP civil/church records for Itapeva (Faxina) and neighboring Sudoeste Paulista towns.","fsPid":null,"lifespan":"1914–1995","place":"Itapeva (Sudoeste Paulista), SP","portrait":null},{"id":"A-14","ahn":14,"gen":4,"line":"maternal","relation":"Bisavô Materno","title":"Pedro Nicácio da Silva","status":"partial","confidence":"medium","childId":"A-7","parentIds":["A-28","A-29"],"summary":"Maternal great-grandfather (father of Elza Isaura da Silva A-7). Shown as \"Pedro Nicacio da...\" on uploaded FamilySearch pedigree screenshot (G852-VY4). Married to Maria Isaura da Silva (A-15). Displays upward parent arrow (^) confirming Gen 5 parents (A-28/A-29) exist in the logged-in FamilySearch Tree. Unconfirmed rural-producer lead in adjacent Guapiara, SP (Bairro Capuavada; emancipated from Capão Bonito 1948) noted but not merged without filiation proof. Excluded homonyms: GWZ7-68R (PE), Costa Rica namesake.","warm":"Copy 7-char FamilySearch PID for A-14 and expand (^) parent arrow for A-28/A-29 from logged-in tree G852-VY4; check Cartório de Registro Civil de Guapiara/SP (CNS 11.940-4, est. 1903) and Capão Bonito/SP (pre-1903).","fsPid":null,"lifespan":"","place":"Guapiara / Capão Bonito, SP","portrait":null},{"id":"A-15","ahn":15,"gen":4,"line":"maternal","relation":"Bisavó Materna","title":"Maria Isaura da Silva","status":"partial","confidence":"medium","childId":"A-7","parentIds":["A-30","A-31"],"summary":"Bisavó materna (1915–Falecida). Filha de João Pinheiro Rodr... (A-30) e Adélia Pinheiro (A-31); casada com Pedro Nicácio da Silva (A-14).","warm":"Copy 7-char FamilySearch PID for A-15 and expand (^) parent arrow for A-30/A-31 from logged-in tree G852-VY4; check Cartório de Registro Civil de Guapiara/SP (CNS 11.940-4) and Itapeva/SP (CNS 11.585-7).","fsPid":null,"lifespan":"1915–Falecida","place":"","portrait":null},{"id":"A-16","ahn":16,"gen":5,"line":"paternal","relation":"Trisavô","title":"João Batista de Paula","status":"cold","confidence":"medium","childId":"A-8","parentIds":[],"summary":"Father of José de Paula (A-8). Verbatim FS card: \"João Batista de ...\" (likely João Batista de Paula); married to Onoria Maria da C... (A-17). Upward ^ arrow confirms Gen 6 parents (A-32/A-33) exist in logged-in FS Tree. Cold on public web.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock direct ancestors.familysearch.org fetch and Gen 6 parents (A-32/A-33).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-17","ahn":17,"gen":5,"line":"paternal","relation":"Trisavó","title":"Onória Maria da Conceição","status":"cold","confidence":"medium","childId":"A-8","parentIds":[],"summary":"Mother of José de Paula (A-8). Verbatim FS card: \"Onoria Maria da C...\" (no H/accent; likely Onória/Honória Maria da Conceição or da Cruz); married to A-16. Upward ^ arrow confirms Gen 6 parents (A-34/A-35). Excluded homonym GY9R-JLS.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock Gen 6 parents (A-34/A-35).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-18","ahn":18,"gen":5,"line":"paternal","relation":"Trisavô","title":"José Bento Cezário","status":"cold","confidence":"medium","childId":"A-9","parentIds":[],"summary":"Father of Joana Maria da Cruz (A-9). Verbatim FS card: \"José Bento Cez...\" (likely José Bento Cezar/Cezário); married to Geraldina Maria Con... (A-19). Upward ^ arrow confirms Gen 6 parents (A-36/A-37). Excluded homonym LT88-1RC.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock Gen 6 parents (A-36/A-37).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-19","ahn":19,"gen":5,"line":"paternal","relation":"Trisavó","title":"Geraldina Maria da Conceição","status":"cold","confidence":"medium","childId":"A-9","parentIds":[],"summary":"Mother of Joana Maria da Cruz (A-9). Verbatim FS card: \"Geraldina Maria Con...\" (likely Geraldina Maria Conceição); married to A-18. Upward ^ arrow confirms Gen 6 parents (A-38/A-39). Excluded homonym LHM3-B7X (Ribeirão Branco SP, wrong spouse).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock Gen 6 parents (A-38/A-39).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-20","ahn":20,"gen":5,"line":"paternal","relation":"Trisavô","title":"João Bento dos Santos","status":"cold","confidence":"medium","childId":"A-10","parentIds":[],"summary":"Father of Firmino Chrispiniano (A-10). Verbatim FS card: \"João Bento dos ...\" (likely João Bento dos Santos); married to Maria do Espírito... (A-21). Empty parent placeholders above him on FS screenshot. Excluded homonyms GZG8-G7Y and L831-WNZ.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 and check Capão Bonito/Buri/Itapeva SP civil/parish records.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-21","ahn":21,"gen":5,"line":"paternal","relation":"Trisavó","title":"Maria do Espírito Santo","status":"cold","confidence":"medium","childId":"A-10","parentIds":[],"summary":"Mother of Firmino Chrispiniano (A-10). Verbatim FS card: \"Maria do Espírito...\" (likely Maria do Espírito Santo); married to A-20. Upward ^ arrow confirms Gen 6 parents (A-42/A-43). Definitively disproved conflation with GX71-7J9 (mother of G8RY-MRL, 0 spouses, 0 parents).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock Gen 6 parents (A-42/A-43).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-22","ahn":22,"gen":5,"line":"paternal","relation":"Trisavô","title":"José Alfredo","status":"cold","confidence":"medium","childId":"A-11","parentIds":[],"summary":"Father of Francelina Alfredo (A-11). Verbatim FS card: \"José Alfredo\"; married to Maria Alfredo (A-23). Upward ^ arrow confirms Gen 6 parents (A-44/A-45). Excluded homonyms G9GL-RQ7 and 99L9-X1G.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock Gen 6 parents (A-44/A-45).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-23","ahn":23,"gen":5,"line":"paternal","relation":"Trisavó","title":"Maria Alfredo","status":"cold","confidence":"medium","childId":"A-11","parentIds":[],"summary":"Mother of Francelina Alfredo (A-11). Verbatim FS card: \"Maria Alfredo\"; married to José Alfredo (A-22). Upward ^ arrow confirms Gen 6 parents (A-46/A-47). Excluded homonyms KWV5-13Z, GWYF-QTB, PHFM-3GP.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock Gen 6 parents (A-46/A-47).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-24","ahn":24,"gen":5,"line":"maternal","relation":"Trisavô","title":"Evaristo da Silva Gouvea","status":"complete","confidence":"high","childId":"A-12","parentIds":["A-48","A-49"],"summary":"Trisavô materno (FS PID: GZZS-9G8). Nascido em 20 mai 1884 em Fornos, Castelo de Paiva, Aveiro, Portugal; filho de Luíz da Silva Gouveia (A-48, GZZS-MSG) e Teresa de Sousa (A-49, GZZS-S4J). Casou-se com Arminda Joaquina Nunes (A-25) em 6 nov 1909 em Fornos, Castelo de Paiva. Em 1909 residia em Mafamude, Vila Nova de Gaia, Porto, e trabalhava como agulheiro dos caminhos de ferro. Casou-se posteriormente com Ana Moutinha (G7PT-3ZC). Faleceu em 11 mai 1958 em Itapeva, São Paulo, Brasil (73 anos). 29 fontes anexadas no FamilySearch.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to fetch dates, places, portrait, and attached primary records.","fsPid":"GZZS-9G8","lifespan":"1884–1958","place":"Castelo de Paiva, PT → Itapeva, SP","portrait":"data:image/jpeg;base64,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"},{"id":"A-25","ahn":25,"gen":5,"line":"maternal","relation":"Trisavó","title":"Arminda Joaquina Nunes","status":"complete","confidence":"high","childId":"A-12","parentIds":["A-50","A-51"],"summary":"Trisavó materna (FS PID: GDCW-54B). Nascida em 3 ago 1884 em Fornos, Castelo de Paiva, Aveiro, Portugal; filha de Manoel de Sá e Silva (A-50, GD8T-LCR) e Rita Joaquina Nunes (A-51, GD8T-249). Casou-se com Evaristo da Silva Gouvea (A-24, GZZS-9G8) em 6 nov 1909 em Fornos, Castelo de Paiva (filho: José da Silva Gouvea, 1910–1988). Faleceu em 6 set 1974 em São João da Madeira, Aveiro, Portugal (90 anos).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to read attached handwritten registry record.","fsPid":"GDCW-54B","lifespan":"1884–1974","place":"Fornos, Castelo de Paiva, PT","portrait":null},{"id":"A-26","ahn":26,"gen":5,"line":"maternal","relation":"Trisavô","title":"José Marques","status":"cold","confidence":"medium","childId":"A-13","parentIds":[],"summary":"Father of Celeste Marques (A-13). Verbatim FS card: \"José Marques\"; married to Alzira de J... Pereira (A-27). Upward ^ arrow confirms Gen 6 parents (A-52/A-53) exist in logged-in FS Tree.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock Gen 6 parents (A-52/A-53).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-27","ahn":27,"gen":5,"line":"maternal","relation":"Trisavó","title":"Alzira de Jesus Pereira","status":"partial","confidence":"medium","childId":"A-13","parentIds":["A-55"],"summary":"Mother of Celeste Marques (A-13). Verbatim FS card: \"Alzira de J... Pereira\" (Alzira de Jesus Pereira) with circular handwritten registry scan portrait; married to José Marques (A-26). Single-parent link to mother Maria de J... Pereira (A-55; no father box A-54).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to inspect attached 19th-century document.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-28","ahn":28,"gen":5,"line":"maternal","relation":"Trisavô","title":"Joaquim Nicácio da Ro...","status":"cold","confidence":"medium","childId":"A-14","parentIds":[],"summary":"Trisavô materno. Cartão FS: \"Joaquim Nicacio da Ro...\" (ou Ba...); casado com Felisbina Maria de Ramos (A-29). Possui pais (^) na árvore do FS.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock Gen 6 parents (A-56/A-57).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-29","ahn":29,"gen":5,"line":"maternal","relation":"Trisavó","title":"Felisbina Maria de Ramos","status":"cold","confidence":"medium","childId":"A-14","parentIds":[],"summary":"Trisavó materna. Cartão FS: \"Felisbina Maria de Ram...\" com ícone de múltiplos relacionamentos; casada com Joaquim Nicácio (A-28). Possui pais (^) na árvore do FS.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to confirm full surname and unlock Gen 6 parents (A-58/A-59).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-30","ahn":30,"gen":5,"line":"maternal","relation":"Trisavô","title":"João Pinheiro Rodrigues","status":"cold","confidence":"medium","childId":"A-15","parentIds":[],"summary":"Father of Maria Isaura da Silva (A-15). Verbatim FS card: \"João Pinheiro R...\" (likely Rodrigues/Ribeiro/Rosa); married to Adelia Pinheiro (A-31). Upward ^ arrow confirms Gen 6 parents (A-60/A-61).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock Gen 6 parents (A-60/A-61).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-31","ahn":31,"gen":5,"line":"maternal","relation":"Trisavó","title":"Adélia Pinheiro","status":"cold","confidence":"medium","childId":"A-15","parentIds":[],"summary":"Mother of Maria Isaura da Silva (A-15). Verbatim FS card: \"Adelia Pinheiro\"; married to João Pinheiro R... (A-30). Upward ^ arrow confirms Gen 6 parents (A-62/A-63).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to unlock Gen 6 parents (A-62/A-63).","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-48","ahn":48,"gen":6,"line":"maternal","relation":"Tetravô","title":"Luíz da Silva Gouveia","status":"complete","confidence":"high","childId":"A-24","parentIds":["A-97"],"summary":"Tetravô materno (FS PID: GZZS-MSG). Nascido em 6 jul 1844 em Fornos, Castelo de Paiva, Aveiro, Portugal; filho de Maria Joaquina da Silva Gouveia (A-97, GD68-1BM). Casou-se com Teresa de Sousa (A-49, GZZS-S4J) em 10 fev 1877 em Fornos, Castelo de Paiva (5 filhos: Lucinda 1879, Manuel 1880–1970, Evaristo 1884–1958, Joaquim 1888, Generosa 1892). Faleceu em 18 mar 1910 em Fornos, Castelo de Paiva (65 anos). 13 fontes (Registros Paroquiais de Aveiro e Registro Civil SP).","warm":"Livro de Batismos de Fornos (1837–1859): https://digitarq.arquivos.pt/fileViewer/3d33100d38e948519b42347549c5bbb2?isRepresentation=false (assento 6 jul 1844); Óbitos (1907–1911): https://digitarq.arquivos.pt/fileViewer/f8bdaa6f11384da3b3dc2e0d5cd67767?isRepresentation=false (18 mar 1910).","fsPid":"GZZS-MSG","lifespan":"1844–1910","place":"Fornos, Castelo de Paiva, PT","portrait":"data:image/jpeg;base64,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"},{"id":"A-49","ahn":49,"gen":6,"line":"maternal","relation":"Tetravó","title":"Teresa de Sousa","status":"complete","confidence":"high","childId":"A-24","parentIds":["A-98","A-99"],"summary":"Tetravó materna (FS PID: GZZS-S4J). Nascida em 4 abr 1854 em Sobrado, Castelo de Paiva, Aveiro, Portugal; filha de Manuel de Sousa (A-98, GD8R-PWL) e Joana Francisca da Rocha (A-99, GD8T-W2Q). Casou-se com Luíz da Silva Gouveia (A-48, GZZS-MSG) em 10 fev 1877 em Fornos, Castelo de Paiva. Faleceu em 7 jun 1937 em Fornos, Castelo de Paiva (83 anos). 14 fontes.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":"GZZS-S4J","lifespan":"1854–1937","place":"Fornos, Castelo de Paiva, PT","portrait":"data:image/jpeg;base64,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"},{"id":"A-50","ahn":50,"gen":6,"line":"maternal","relation":"Tetravô","title":"Manoel de Sá e Silva","status":"partial","confidence":"high","childId":"A-25","parentIds":["A-100","A-101"],"summary":"Tetravô materno (FS PID: GD8T-LCR). Manoel de Sá e Silva (\"2º marido\"), nascido em 29 dez 1851 (Castelo de Paiva, Portugal); filho de Francisco de Sá e Silva (A-100) e Anna Joaquina (A-101); casado com Rita Joaquina Nunes (A-51, GD8T-249).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":"GD8T-LCR","lifespan":"1851–?","place":"Castelo de Paiva, Aveiro, PT","portrait":null},{"id":"A-51","ahn":51,"gen":6,"line":"maternal","relation":"Tetravó","title":"Rita Joaquina Nunes","status":"partial","confidence":"high","childId":"A-25","parentIds":["A-102","A-103"],"summary":"Tetravó materna (FS PID: GD8T-249). Nascida em 28 set 1844 (Castelo de Paiva, Portugal); filha de Antônio Duarte Cerdeira (A-102) e Maria Joaquina Nunes (A-103); casada com Manoel de Sá e Silva (A-50, GD8T-LCR).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":"GD8T-249","lifespan":"1844–?","place":"Castelo de Paiva, Aveiro, PT","portrait":null},{"id":"A-55","ahn":55,"gen":6,"line":"maternal","relation":"Tetravó","title":"Maria de Jesus Pereira","status":"partial","confidence":"medium","childId":"A-27","parentIds":["A-110","A-111"],"summary":"Mother of Alzira de Jesus Pereira (A-27). Verbatim FS card: \"Maria de J... Pereira\" (Maria de Jesus Pereira) with circular handwritten registry scan portrait; daughter of João Gonçalves ... (A-110) and Maria Pereira (A-111).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-97","ahn":97,"gen":7,"line":"maternal","relation":"Pentavó","title":"Maria Joaquina da Silva Gouveia","status":"partial","confidence":"medium","childId":"A-48","parentIds":["A-194","A-195"],"summary":"Pentavó materna (FS PID: GD68-1BM). Mãe de Luíz da Silva Gouveia (A-48, GZZS-MSG); filha de Antônio da Silva (A-194) e Joanna Maria (A-195).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":"GD68-1BM","lifespan":"","place":"","portrait":null},{"id":"A-98","ahn":98,"gen":7,"line":"maternal","relation":"Pentavô","title":"Manuel de Sousa","status":"complete","confidence":"high","childId":"A-49","parentIds":["A-196","A-197"],"summary":"Pentavô materno (FS PID: GD8R-PWL). Nascido cerca de 1798 em Sobrado, Castelo de Paiva, Aveiro, Portugal; filho de Bernardo José dos Santos (A-196, G67Z-9P6) e Francisca de Sousa (A-197, GDGQ-ZC5). Casou-se com Joana Francisca da Rocha (A-99, GD8T-W2Q) em 20 nov 1843 em Santa Maria de Sardoura, Castelo de Paiva (6 filhos: Elisa 1847–1908, Teresa 1854–1937, Dinis 1857, Joaquina 1862, Inocêncio, +1). Faleceu em 30 ago 1890 em Sobrado, Castelo de Paiva (93 anos). 27 fontes (Registros Paroquiais de Aveiro).","warm":"Livro de Batismos de Sobrado (1787–1818): https://digitarq.arquivos.pt/fileViewer/e26bfa096bd94da89bf9c9e74fbba677?isRepresentation=false (~1798); Casamentos de Santa Maria de Sardoura (1785–1860): https://digitarq.arquivos.pt/fileViewer/fa50ef8cd25d4b65947a6c893d2a1794?isRepresentation=false (20 nov 1843); Óbitos Sobrado (1883–1890): https://digitarq.arquivos.pt/fileViewer/27e3be2d8fc64b7d98469aff9dec7372?isRepresentation=false (30 ago 1890).","fsPid":"GD8R-PWL","lifespan":"1798–1890","place":"Sobrado, Castelo de Paiva, PT","portrait":null},{"id":"A-99","ahn":99,"gen":7,"line":"maternal","relation":"Pentavó","title":"Joana Francisca da Rocha","status":"complete","confidence":"high","childId":"A-49","parentIds":["A-198","A-199"],"summary":"Pentavó materna (FS PID: GD8T-W2Q). Nascida em Santa Maria de Sardoura, Castelo de Paiva, Aveiro, Portugal; filha de Bernardo \"António ou José\" de Cosme? (A-198, GDGQ-TB2) e Maria Francisca (A-199, GDG7-94C). Casou-se com Manuel de Sousa (A-98, GD8R-PWL) em 20 nov 1843 em Santa Maria de Sardoura. Faleceu em Sobrado, Castelo de Paiva.","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":"GD8T-W2Q","lifespan":"?–?","place":"Sobrado, Castelo de Paiva, PT","portrait":null},{"id":"A-100","ahn":100,"gen":7,"line":"maternal","relation":"Pentavô","title":"Francisco de Sá e Silva","status":"partial","confidence":"medium","childId":"A-50","parentIds":["A-200","A-201"],"summary":"Father of Manoel de Sá e Silva (A-50). Married to Anna Joaquina (A-101); son of Antonio de Sá... (A-200) and Antonia da Silva (A-201).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-101","ahn":101,"gen":7,"line":"maternal","relation":"Pentavó","title":"Anna Joaquina","status":"partial","confidence":"medium","childId":"A-50","parentIds":["A-202","A-203"],"summary":"Mother of Manoel de Sá e Silva (A-50). Married to Francisco de Sá e Silva (A-100); daughter of José de Sousa? (A-202) and Maria Clara (A-203).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-102","ahn":102,"gen":7,"line":"maternal","relation":"Pentavô","title":"Antônio Duarte Cerdeira","status":"partial","confidence":"medium","childId":"A-51","parentIds":["A-204","A-205"],"summary":"Pentavô materno. Cartão FS: \"Antônio Duarte Cerdei...\"; filho de José Nunes (A-204) e Antônia Jo... (A-205); casado com Maria Joaquina Nunes (A-103).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-103","ahn":103,"gen":7,"line":"maternal","relation":"Pentavó","title":"Maria Joaquina Nunes","status":"cold","confidence":"medium","childId":"A-51","parentIds":[],"summary":"Pentavó materna. Cartão FS: \"Maria Joaquina Nun...\"; casada com Antônio Duarte Cerdeira (A-102).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 and inspect marriage/baptism records.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-110","ahn":110,"gen":7,"line":"maternal","relation":"Pentavô","title":"João Gonçalves ...","status":"partial","confidence":"medium","childId":"A-55","parentIds":["A-220","A-221"],"summary":"Father of Maria de Jesus Pereira (A-55). Verbatim FS card: \"João Gonçalves ...\" with circular handwritten registry scan portrait; married to Maria Pereira (A-111); son of Manoel José Gonçalves... (A-220) and Maria Joaquina de Jesus (A-221).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-111","ahn":111,"gen":7,"line":"maternal","relation":"Pentavó","title":"Maria Pereira","status":"partial","confidence":"medium","childId":"A-55","parentIds":["A-222","A-223"],"summary":"Mother of Maria de Jesus Pereira (A-55). Carries circular handwritten registry scan portrait; married to João Gonçalves ... (A-110); daughter of Manoel Gonçalves... (A-222) and Anna Maria Henriques (A-223).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-194","ahn":194,"gen":8,"line":"maternal","relation":"Hexavô","title":"Antônio da Silva","status":"cold","confidence":"medium","childId":"A-97","parentIds":[],"summary":"Father of Maria Joaquina da Silva G... (A-97). Married to Joanna Maria (A-195). Top row of uploaded FS screenshot (Gen 8).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to inspect Gen 9+.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-195","ahn":195,"gen":8,"line":"maternal","relation":"Hexavó","title":"Joanna Maria","status":"cold","confidence":"medium","childId":"A-97","parentIds":[],"summary":"Mother of Maria Joaquina da Silva G... (A-97). Married to Antônio da Silva (A-194). Top row of uploaded FS screenshot (Gen 8).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-196","ahn":196,"gen":8,"line":"maternal","relation":"Hexavô","title":"Bernardo José dos Santos","status":"cold","confidence":"medium","childId":"A-98","parentIds":[],"summary":"Hexavô materno (FS PID: G67Z-9P6). Casado com Francisca de Sousa (A-197, GDGQ-ZC5) em Sobrado, Castelo de Paiva, Aveiro, Portugal (6 filhos, incluindo Manuel de Sousa c. 1798–1890).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":"G67Z-9P6","lifespan":"","place":"Sobrado, Castelo de Paiva, PT","portrait":null},{"id":"A-197","ahn":197,"gen":8,"line":"maternal","relation":"Hexavó","title":"Francisca de Sousa","status":"cold","confidence":"high","childId":"A-98","parentIds":[],"summary":"Hexavó materna (FS PID: GDGQ-ZC5). Nascida e falecida em Sobrado, Castelo de Paiva, Aveiro, Portugal. Teve ao menos 3 filhos e 3 filhas com Bernardo José dos Santos (A-196, G67Z-9P6): João (1798–1878), Manuel (c. 1798–1890), Custódia (1803–1873), Josefa (1809–1889), Ana e +1.","warm":"Pesquisar batismo e casamento de Francisca de Sousa e Bernardo José dos Santos (~1770–1797) nos livros paroquiais de Sobrado, Castelo de Paiva (Arquivo Distrital de Aveiro / tombo.pt).","fsPid":"GDGQ-ZC5","lifespan":"?–?","place":"Sobrado, Castelo de Paiva, PT","portrait":null},{"id":"A-198","ahn":198,"gen":8,"line":"maternal","relation":"Hexavô","title":"Bernardo 'António ou José' de Cosme?","status":"cold","confidence":"medium","childId":"A-99","parentIds":[],"summary":"Hexavô materno (FS PID: GDGQ-TB2). Pai de Joana Francisca da Rocha (A-99, GD8T-W2Q); casado com Maria Francisca (A-199, GDG7-94C).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":"GDGQ-TB2","lifespan":"","place":"","portrait":null},{"id":"A-199","ahn":199,"gen":8,"line":"maternal","relation":"Hexavó","title":"Maria Francisca","status":"cold","confidence":"medium","childId":"A-99","parentIds":[],"summary":"Hexavó materna (FS PID: GDG7-94C). Mãe de Joana Francisca da Rocha (A-99, GD8T-W2Q); casada com Bernardo de Cosme? (A-198, GDGQ-TB2).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":"GDG7-94C","lifespan":"","place":"","portrait":null},{"id":"A-200","ahn":200,"gen":8,"line":"maternal","relation":"Hexavô","title":"Antonio de Sá...","status":"cold","confidence":"medium","childId":"A-100","parentIds":[],"summary":"Father of Francisco de Sá e Silva (A-100). Married to Antonia da Silva (A-201). Top row of uploaded FS screenshot (Gen 8, partially behind toolbar).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-201","ahn":201,"gen":8,"line":"maternal","relation":"Hexavó","title":"Antonia da Silva","status":"cold","confidence":"medium","childId":"A-100","parentIds":[],"summary":"Mother of Francisco de Sá e Silva (A-100). Married to Antonio de Sá... (A-200). Top row of uploaded FS screenshot (Gen 8, partially behind toolbar).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-202","ahn":202,"gen":8,"line":"maternal","relation":"Hexavô","title":"José de Sousa","status":"cold","confidence":"medium","childId":"A-101","parentIds":[],"summary":"Father of Anna Joaquina (A-101). Married to Maria Clara (A-203). Card partially obscured by toolbar on uploaded FS screenshot (Gen 8).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to confirm surname.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-203","ahn":203,"gen":8,"line":"maternal","relation":"Hexavó","title":"Maria Clara","status":"cold","confidence":"medium","childId":"A-101","parentIds":[],"summary":"Mother of Anna Joaquina (A-101). Married to José de Sousa (A-202). Top row of uploaded FS screenshot (Gen 8).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-204","ahn":204,"gen":8,"line":"maternal","relation":"Hexavô","title":"José Nunes","status":"cold","confidence":"medium","childId":"A-102","parentIds":[],"summary":"Father of Antônio Duarte Cer... (A-102). Married to Antônia Jo... (A-205). Top row of uploaded FS screenshot (Gen 8).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-205","ahn":205,"gen":8,"line":"maternal","relation":"Hexavó","title":"Antônia Jo...","status":"cold","confidence":"medium","childId":"A-102","parentIds":[],"summary":"Mother of Antônio Duarte Cer... (A-102). Married to José Nunes (A-204). Top row of uploaded FS screenshot (Gen 8).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-220","ahn":220,"gen":8,"line":"maternal","relation":"Hexavô","title":"Manoel José Gonçalves...","status":"cold","confidence":"medium","childId":"A-110","parentIds":[],"summary":"Father of João Gonçalves ... (A-110). Married to Maria Joaquina de Jesus (A-221). Top row of uploaded FS screenshot (Gen 8).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-221","ahn":221,"gen":8,"line":"maternal","relation":"Hexavó","title":"Maria Joaquina de Jesus","status":"cold","confidence":"medium","childId":"A-110","parentIds":[],"summary":"Mother of João Gonçalves ... (A-110). Verbatim FS card: \"Maria Joaq... de Jesus\"; married to Manoel José Gonçalves... (A-220).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-222","ahn":222,"gen":8,"line":"maternal","relation":"Hexavô","title":"Manoel Gonçalves...","status":"cold","confidence":"medium","childId":"A-111","parentIds":[],"summary":"Father of Maria Pereira (A-111). Carries distinctive colorful portrait/crest icon on uploaded FS screenshot (Gen 8); married to Anna Maria Henriques (A-223).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4 to view attached portrait/crest and Gen 9+.","fsPid":null,"lifespan":"","place":"","portrait":null},{"id":"A-223","ahn":223,"gen":8,"line":"maternal","relation":"Hexavó","title":"Anna Maria Henriques","status":"cold","confidence":"medium","childId":"A-111","parentIds":[],"summary":"Mother of Maria Pereira (A-111). Verbatim FS card: \"Anna M... Henriqu...\" (likely Anna Maria Henriques/Henriqueta); married to Manoel Gonçalves... (A-222).","warm":"Copy 7-char FS PID from logged-in tree G852-VY4.","fsPid":null,"lifespan":"","place":"","portrait":null}]};
+const byId = new Map(DATA.nodes.map(n => [n.id, n]));
+const byAhn = new Map(DATA.nodes.map(n => [n.ahn, n]));
+
+const GEN_NAMES = {
+  1: "Geração 1 — Probando",
+  2: "Geração 2 — Pais",
+  3: "Geração 3 — Avós",
+  4: "Geração 4 — Bisavós",
+  5: "Geração 5 — Trisavós",
+  6: "Geração 6 — Tetravós",
+  7: "Geração 7 — Pentavós",
+  8: "Geração 8 — Hexavós"
+};
+const STATUS_COLOR = { complete:"var(--ok)", partial:"var(--part)", living:"var(--live)", cold:"var(--cold)" };
+const STATUS_LABEL = { complete:"Completo", partial:"Parcial", living:"Vivo(a)", cold:"A pesquisar" };
+
+function esc(s) { return String(s||"").replace(/[&<>"]/g, c => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;" }[c])); }
+
+// Stats bar
+document.getElementById("stats-bar").innerHTML = [
+  `<span class="pill"><b>${DATA.stats.totalNodes}</b> ancestrais</span>`,
+  `<span class="pill"><b>8</b> gerações</span>`,
+  `<span class="pill"><i class="dot" style="background:var(--ok)"></i><b>${DATA.stats.byStatus.complete||0}</b> completos</span>`,
+  `<span class="pill"><i class="dot" style="background:var(--part)"></i><b>${DATA.stats.byStatus.partial||0}</b> parciais</span>`,
+  `<span class="pill"><i class="dot" style="background:var(--cold)"></i><b>${DATA.stats.byStatus.cold||0}</b> folhas</span>`
+].join("");
+
+function cardHtml(n, showToggle=false, hasKids=false) {
+  const av = n.portrait
+    ? `<img class="avatar" src="${n.portrait}" alt="${esc(n.title)}" />`
+    : `<div class="avatar-ph">${n.id}</div>`;
+  const pidHtml = n.fsPid ? `<span class="pid-tag">${esc(n.fsPid)}</span>` : "";
+  const tog = showToggle && hasKids
+    ? `<span class="toggle-btn" onclick="event.stopPropagation();toggleBranch('${n.id}',this)" title="Expandir/recolher pais">▾</span>`
+    : "";
+  return `<div class="g-card" data-id="${n.id}" data-line="${n.line}" onclick="selectNode('${n.id}')">
+    <div class="g-head">
+      ${av}
+      <div style="min-width:0;flex:1">
+        <div class="g-title">${esc(n.title)}</div>
+        <div class="g-sub">
+          <span>${n.id} · ${esc(n.relation)}</span>
+          ${n.lifespan ? `<span>· <b>${esc(n.lifespan)}</b></span>` : ""}
+        </div>
+      </div>
+    </div>
+    ${n.place ? `<div class="g-place">📍 ${esc(n.place)}</div>` : ""}
+    <div class="g-foot">
+      <span><i class="dot" style="background:${STATUS_COLOR[n.status]||"var(--cold)"}"></i> ${STATUS_LABEL[n.status]||n.status}</span>
+      <span style="display:flex;align-items:center;gap:6px">${pidHtml}${tog}</span>
+    </div>
+  </div>`;
+}
+
+// 1. Build Graph View
+function buildBranch(ahn) {
+  const n = byAhn.get(ahn);
+  if (!n) return "";
+  const hasKids = byAhn.has(ahn * 2) || byAhn.has(ahn * 2 + 1);
+  const kids = hasKids ? `<ul class="branch" data-parent="${n.id}">${buildBranch(ahn*2)}${buildBranch(ahn*2+1)}</ul>` : "";
+  return `<li class="node" data-id="${n.id}" data-gen="${n.gen}" data-line="${n.line}">${cardHtml(n, true, hasKids)}${kids}</li>`;
+}
+document.getElementById("graph-pane").innerHTML = `<div class="graph-root" id="graph-root"><ul class="branch">${buildBranch(1)}</ul></div>`;
+
+// 2. Build Generations View
+function renderGens(filtered) {
+  let out = "";
+  for (let g = 1; g <= 8; g++) {
+    const items = filtered.filter(n => n.gen === g);
+    if (!items.length) continue;
+    out += `<section class="gen-group">
+      <div class="gen-header" onclick="this.nextElementSibling.classList.toggle('hidden')">
+        <h2>${GEN_NAMES[g] || "Geração "+g} <span class="pill">${items.length}</span></h2>
+        <span style="font-size:12px;color:var(--muted)">▾</span>
+      </div>
+      <div class="gen-grid">${items.map(n => cardHtml(n, false, false)).join("")}</div>
+    </section>`;
+  }
+  document.getElementById("gens-pane").innerHTML = out || '<p style="color:var(--muted)">Nenhum ancestral encontrado.</p>';
+}
+
+// 3. Build Table View
+function renderTable(filtered) {
+  const rows = filtered.map(n => `<tr onclick="selectNode('${n.id}')">
+    <td><b>${n.id}</b></td>
+    <td>G${n.gen}</td>
+    <td>${n.line==="paternal"?"Paterna":n.line==="maternal"?"Materna":"Probando"}</td>
+    <td><b>${esc(n.title)}</b></td>
+    <td>${esc(n.lifespan||"—")}</td>
+    <td>${esc(n.place||"—")}</td>
+    <td>${n.fsPid ? `<span class="pid-tag">${n.fsPid}</span>` : "—"}</td>
+    <td>${STATUS_LABEL[n.status]||n.status}</td>
+  </tr>`).join("");
+  document.getElementById("table-pane").innerHTML = `<table>
+    <thead><tr><th>ID</th><th>Gen</th><th>Linha</th><th>Nome</th><th>Datas</th><th>Local</th><th>FS PID</th><th>Status</th></tr></thead>
+    <tbody>${rows}</tbody>
+  </table>`;
+}
+
+function toggleBranch(id, btn) {
+  const ul = document.querySelector(`ul[data-parent="${id}"]`);
+  if (!ul) return;
+  ul.classList.toggle("hidden");
+  if (btn) btn.textContent = ul.classList.contains("hidden") ? "▸" : "▾";
+}
+function expandAll(open) {
+  document.querySelectorAll("ul.branch[data-parent]").forEach(ul => {
+    const li = ul.closest("li.node");
+    const hide = !open && Number(li.dataset.gen) >= 4;
+    ul.classList.toggle("hidden", hide);
+    const b = li.querySelector(":scope > .g-card .toggle-btn");
+    if (b) b.textContent = hide ? "▸" : "▾";
+  });
+}
+
+function relLink(id) {
+  const r = byId.get(id);
+  if (!r) return esc(id);
+  return `<a class="rel-link" onclick="revealAndSelect('${id}')">${esc(id)} — ${esc(r.title)}</a>`;
+}
+function revealAndSelect(id) {
+  if (currentView === "graph") {
+    const li = document.querySelector(`#graph-pane li.node[data-id="${id}"]`);
+    if (li) {
+      for (let ul = li.parentElement; ul && ul.dataset && ul.dataset.parent; ul = ul.parentElement.parentElement) {
+        if (ul.classList.contains("hidden")) toggleBranch(ul.dataset.parent, ul.parentElement.querySelector(":scope > .g-card .toggle-btn"));
+      }
+      li.querySelector(":scope > .g-card").scrollIntoView({ block:"center", inline:"center", behavior:"smooth" });
+    }
+  }
+  selectNode(id);
+}
+
+function selectNode(id) {
+  document.querySelectorAll(".g-card.active").forEach(c => c.classList.remove("active"));
+  document.querySelectorAll(`.g-card[data-id="${id}"]`).forEach(c => c.classList.add("active"));
+  const n = byId.get(id);
+  const d = document.getElementById("detail");
+  d.classList.remove("hidden");
+  d.scrollTop = 0;
+  const av = n.portrait ? `<img class="d-avatar" src="${n.portrait}" alt="" />` : "";
+  const child = n.childId ? relLink(n.childId) : "Nenhum (probando)";
+  const parents = n.parentIds.length ? n.parentIds.map(relLink).join("<br>") : "Nenhum registrado";
+  const fsLink = n.fsPid ? `<a class="fs-btn" href="https://ancestors.familysearch.org/en/${n.fsPid}/" target="_blank" rel="noopener">Abrir no FamilySearch (${n.fsPid}) ↗</a>` : "";
+  d.innerHTML = `<button class="d-close" onclick="closeDetail()" aria-label="Fechar">×</button>
+    <div class="d-top">
+      ${av}
+      <div>
+        <div style="font-size:11px;color:var(--muted)">${n.id} · Geração ${n.gen} · ${esc(n.relation)}</div>
+        <h2 style="margin:2px 0 4px;font-size:17px">${esc(n.title)}</h2>
+        <span class="pill"><i class="dot" style="background:${STATUS_COLOR[n.status]||"var(--cold)"}"></i>${STATUS_LABEL[n.status]||n.status}</span>
+        ${n.lifespan ? `<span class="pill">${esc(n.lifespan)}</span>` : ""}
+      </div>
+    </div>
+    ${n.place ? `<div class="sec"><h3>Localização</h3><div class="box">📍 ${esc(n.place)}</div></div>` : ""}
+    <div class="sec"><h3>Vínculos Diretos</h3><div class="box"><b>Descendente:</b> ${child}<br><b>Pais:</b><br>${parents}</div></div>
+    <div class="sec"><h3>Histórico &amp; Evidências</h3><div class="box">${esc(n.summary||"—")}${fsLink ? "<br>"+fsLink : ""}</div></div>
+    ${n.warm ? `<div class="sec"><h3>Próximo Passo de Pesquisa</h3><div class="box">${esc(n.warm)}</div></div>` : ""}`;
+}
+function closeDetail() {
+  document.getElementById("detail").classList.add("hidden");
+  document.querySelectorAll(".g-card.active").forEach(c => c.classList.remove("active"));
+}
+
+// Filtering
+function applyFilter() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const lf = document.getElementById("line-filter").value;
+  const filtered = DATA.nodes.filter(n => {
+    const text = (n.id + " " + n.title + " " + n.summary + " " + n.place + " " + n.lifespan + " " + (n.fsPid||"")).toLowerCase();
+    return (!q || text.includes(q)) && (!lf || n.line === lf);
+  });
+  const okIds = new Set(filtered.map(n => n.id));
+  document.getElementById("match-count").textContent = (q || lf) ? `${filtered.length} resultados` : "";
+  document.querySelectorAll("#graph-pane .g-card").forEach(c => c.classList.toggle("dimmed", !okIds.has(c.dataset.id)));
+  renderGens(filtered);
+  renderTable(filtered);
+}
+document.getElementById("q").addEventListener("input", applyFilter);
+document.getElementById("line-filter").addEventListener("change", applyFilter);
+
+// View switching & Zoom
+let currentView = window.innerWidth < 768 ? "gens" : "graph";
+let scale = 1;
+const graphPane = document.getElementById("graph-pane");
+const graphRoot = document.getElementById("graph-root");
+
+function setView(v) {
+  currentView = v;
+  ["gens","graph","table"].forEach(k => {
+    document.getElementById(k+"-pane").classList.toggle("hidden", k !== v);
+    document.getElementById("tab-"+k).classList.toggle("active", k === v);
+  });
+  document.getElementById("graph-ctrls").classList.toggle("hidden", v !== "graph");
+  if (v === "graph") setTimeout(fitGraph, 20);
+}
+function setScale(v) {
+  scale = Math.min(1.5, Math.max(0.32, v));
+  graphRoot.style.zoom = scale;
+  document.getElementById("scale-btn").textContent = Math.round(scale * 100) + "%";
+}
+function fitGraph() {
+  const w = graphRoot.getBoundingClientRect().width / scale;
+  if (w > 0) setScale(Math.max(0.42, Math.min(0.95, (graphPane.clientWidth - 40) / w)));
+  graphPane.scrollTo(0, 0);
+}
+function zoomBy(f) { setScale(scale * f); }
+function toggleTheme() {
+  const el = document.documentElement;
+  const next = el.dataset.theme === "dark" ? "light" : "dark";
+  el.dataset.theme = next;
+  document.getElementById("theme-btn").textContent = next === "dark" ? "☀ Claro" : "🌙 Escuro";
+}
+
+// Drag to pan on graph
+let drag = null;
+graphPane.addEventListener("pointerdown", e => {
+  if (e.pointerType !== "mouse" || e.button !== 0 || e.target.closest(".g-card, button")) return;
+  drag = { x:e.clientX, y:e.clientY, left:graphPane.scrollLeft, top:graphPane.scrollTop };
+  e.preventDefault();
+});
+window.addEventListener("pointermove", e => {
+  if (!drag) return;
+  graphPane.classList.add("dragging");
+  graphPane.scrollTo(drag.left - (e.clientX - drag.x), drag.top - (e.clientY - drag.y));
+});
+window.addEventListener("pointerup", () => { drag = null; graphPane.classList.remove("dragging"); });
+
+applyFilter();
+setView(currentView);
+</script>
+</body>
+</html>
