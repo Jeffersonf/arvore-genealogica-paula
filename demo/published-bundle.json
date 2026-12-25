@@ -1,0 +1,5153 @@
+{
+  "kind": "published-bundle",
+  "schemaVersion": 1,
+  "archiveId": "jefferson-paula-goveia",
+  "title": "Família Paula & Goveia",
+  "subtitle": "10 gerações · Brasil (SP) e Portugal (Aveiro, Porto, Viseu, Guarda)",
+  "probandId": "A-1",
+  "projectionMode": "public-strict",
+  "generatedAt": "2026-12-25T22:03:40.085Z",
+  "people": [
+    {
+      "id": "A-1",
+      "ahnentafel": 1,
+      "generation": 1,
+      "displayName": "Living Relative",
+      "isLiving": true,
+      "isRedactedPlaceholder": true,
+      "epistemic": "documented",
+      "researchStatus": "living",
+      "confidence": "high"
+    },
+    {
+      "id": "A-2",
+      "ahnentafel": 2,
+      "generation": 2,
+      "displayName": "Living Relative",
+      "isLiving": true,
+      "isRedactedPlaceholder": true,
+      "epistemic": "documented",
+      "researchStatus": "living",
+      "confidence": "high"
+    },
+    {
+      "id": "A-3",
+      "ahnentafel": 3,
+      "generation": 2,
+      "displayName": "Living Relative",
+      "isLiving": true,
+      "isRedactedPlaceholder": true,
+      "epistemic": "documented",
+      "researchStatus": "living",
+      "confidence": "high"
+    },
+    {
+      "id": "A-4",
+      "ahnentafel": 4,
+      "generation": 3,
+      "branch": "Paula & Cruz",
+      "displayName": "Sebastião de Paula",
+      "givenName": "Sebastião",
+      "surname": "Paula",
+      "sex": "M",
+      "isLiving": false,
+      "birth": {
+        "raw": "30 Nov 1933",
+        "qualifier": "exact",
+        "earliestYear": 1933,
+        "latestYear": 1933,
+        "sortYear": 1933,
+        "month": 11,
+        "day": 30
+      },
+      "birthPlaceId": "itapeva_sp",
+      "death": {
+        "raw": "18 May 1982",
+        "qualifier": "exact",
+        "earliestYear": 1982,
+        "latestYear": 1982,
+        "sortYear": 1982,
+        "month": 5,
+        "day": 18
+      },
+      "deathPlaceId": "itapeva_sp",
+      "burialPlaceId": "itapeva_sp",
+      "occupation": "Aposentado",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Avô paterno. Certidão primária SP: nascido em 30 nov 1933 em Itapeva, SP; casou-se em 28 mar 1953 em Itaberá, SP (cert. nº 1275, ark:/61903/1:1:6X84-G854) com Maria dos Santos Alfredo (A-5); faleceu em 18 mai 1982 (48 anos, aposentado; ark:/61903/1:1:6Y67-6D4P), sepultado em Itapeva, SP. Nota: o cartão resumido da árvore do FS exibe \"1930–1968\", divergindo dos registros civis primários (mantidas as datas das certidões). Filho de José Francisco de Paula (A-8, GFXT-VGC) e Joana Maria da Cruz (A-9, GFXT-J3M).",
+      "warmWith": "Obtain 7-char FamilySearch PID from logged-in tree G852-VY4, or request Certidão de Inteiro Teor (marriage/death) at Cartório de Registro Civil de Itapeva/SP (CNS 11.585-7) or registrocivil.org.br.",
+      "tags": [
+        "Brasil"
+      ],
+      "significance": {
+        "tier": 2,
+        "label": "Âncora Paterna (Itapeva)",
+        "reason": "Registro civil primário (1933–1982) desfez divergência de datas no FS.",
+        "score": 80
+      },
+      "notableHighlight": "Registro civil primário (1933–1982) desfez divergência de datas no FS.",
+      "contradictions": [
+        {
+          "id": "c_a4_dates",
+          "title": "Datas divergentes entre Registro Civil e FamilySearch",
+          "claim": "Cartão do FamilySearch indica 1930–1968.",
+          "resolution": "Prevalece o Registro Civil primário de SP: nascimento em 30 nov 1933 (Itapeva), casamento em 28 mar 1953 (Itaberá, cert. 1275) e óbito em 18 mai 1982 aos 48 anos (Itapeva, ark:/61903/1:1:6Y67-6D4P).",
+          "status": "resolved"
+        }
+      ],
+      "sourceIds": [
+        "src_sp_rc_1953",
+        "src_sp_rc_1982"
+      ]
+    },
+    {
+      "id": "A-5",
+      "ahnentafel": 5,
+      "generation": 3,
+      "branch": "Chrispiniano & Alfredo",
+      "displayName": "Maria dos Santos Paula (nasc. Alfredo)",
+      "givenName": "Maria",
+      "surname": "Paula",
+      "maidenName": "Alfredo",
+      "sex": "F",
+      "isLiving": false,
+      "birth": {
+        "raw": "1938",
+        "qualifier": "exact",
+        "earliestYear": 1938,
+        "latestYear": 1938,
+        "sortYear": 1938
+      },
+      "birthPlaceId": "itabera_sp",
+      "death": {
+        "raw": "2014",
+        "qualifier": "exact",
+        "earliestYear": 2014,
+        "latestYear": 2014,
+        "sortYear": 2014
+      },
+      "deathPlaceId": "itapeva_sp",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Avó paterna (1938–2014 no cartão do FS; corrige leitura anterior 1928–2014). Nome de solteira: Maria dos Santos Alfredo. Filha de Firmino Chrispiniano Ro... (A-10) e Francelina Alfredo (A-11). Casou-se em 28 mar 1953 em Itaberá, SP (cert. nº 1275, ark:/61903/1:1:6X84-G854) com Sebastião de Paula (A-4, 1933–1982). Irmãos visíveis apenas para desambiguação de sobrenome: João Alfredo, Maria dos Santos, Elena Rodrigues (1940–1966) e Manoel Rodrigues (1942–Falecido).",
+      "warmWith": "Obtain 7-char FamilySearch PID from logged-in tree G852-VY4, or request Certidão de Inteiro Teor (marriage with Sebastião de Paula / birth of A-2) in Itapeva, Capão Bonito, Buri, or Guapiara, SP.",
+      "tags": [
+        "Brasil"
+      ],
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "A-6",
+      "ahnentafel": 6,
+      "generation": 3,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Adelino da Silva Goveia",
+      "givenName": "Adelino",
+      "surname": "Goveia",
+      "sex": "M",
+      "isLiving": false,
+      "birth": {
+        "raw": "1932/1933",
+        "qualifier": "between",
+        "earliestYear": 1932,
+        "latestYear": 1932,
+        "sortYear": 1932
+      },
+      "birthPlaceId": "itapeva_sp",
+      "deathPlaceId": "itapeva_sp",
+      "epistemic": "candidate",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Avô materno (1932–Falecido). Variantes: Goveia / Gouveia / Gouvêa. Filho de José da Silva Gouveia (A-12) e Celeste Marques (A-13); casado com Elza Isaura da Silva (A-7). Âncora regional: Itapeva, SP.",
+      "warmWith": "Obtain 7-char FamilySearch PID from logged-in tree G852-VY4; search CNF Brasil (falecidosnobrasil.org.br) and Cartório de Registro Civil de Itapeva/SP (CNS 11.585-7) under Goveia/Gouveia/Gouvêa.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-7",
+      "ahnentafel": 7,
+      "generation": 3,
+      "displayName": "Living Relative",
+      "isLiving": true,
+      "isRedactedPlaceholder": true,
+      "epistemic": "documented",
+      "researchStatus": "living",
+      "confidence": "high"
+    },
+    {
+      "id": "A-8",
+      "ahnentafel": 8,
+      "generation": 4,
+      "branch": "Paula & Cruz",
+      "displayName": "José Francisco de Paula",
+      "givenName": "José",
+      "surname": "Paula",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "itapeva_sp",
+      "death": {
+        "raw": "BEF 18 May 1982",
+        "qualifier": "before",
+        "earliestYear": 1982,
+        "latestYear": 1982,
+        "sortYear": 1982
+      },
+      "deathPlaceId": "itabera_sp",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Bisavô paterno (FS PID: GFXT-VGC). Nome completo confirmado no casamento da filha Maria Aparecida de Paula em 15 mar 1944 em Itaberá, São Paulo (cert. nº 758, ark:/61903/1:1:6X8W-7MZC). Natural de Itapeva, SP; casado com Joana Maria da Cruz (A-9, GFXT-J3M). Filho de João Batista de Paula (A-16) e Onória Maria da Conceição (A-17). Já falecido em 18 mai 1982 (citado como \"Finados José de Paula\" no óbito de Sebastião de Paula).",
+      "tags": [
+        "FS:GFXT-VGC",
+        "Brasil"
+      ],
+      "sourceIds": [
+        "src_sp_rc_1953",
+        "src_sp_rc_1982"
+      ]
+    },
+    {
+      "id": "A-9",
+      "ahnentafel": 9,
+      "generation": 4,
+      "branch": "Paula & Cruz",
+      "displayName": "Joana Maria da Cruz",
+      "givenName": "Joana",
+      "surname": "Cruz",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "itabera_sp",
+      "deathPlaceId": "itabera_sp",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Bisavó paterna (FS PID: GFXT-J3M). Casada com José Francisco de Paula (A-8, GFXT-VGC). Filha de José Bento Cezário (A-18) e Geraldina Maria Conceição (A-19). 4 fontes em Brasil, São Paulo, Registro Civil (1925–2023): Itaberá/SP (1944 e 1953) e óbito de Sebastião de Paula em Itapeva/SP (1982).",
+      "tags": [
+        "FS:GFXT-J3M",
+        "Brasil"
+      ],
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "A-10",
+      "ahnentafel": 10,
+      "generation": 4,
+      "branch": "Chrispiniano & Alfredo",
+      "displayName": "Firmino Chrispiniano Ro...",
+      "givenName": "Firmino",
+      "surname": "Ro...",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "itabera_sp",
+      "epistemic": "candidate",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Bisavô paterno (Falecido). Cartão FS: \"Firmino Chrispiniano Ro...\" — muito provavelmente \"Firmino Chrispiniano Rodrigues\" (corroborado pelos filhos listados no print com sobrenome Rodrigues: Elena Rodrigues 1940–1966 e Manoel Rodrigues 1942–Falecido). Filho de João Bento dos Santos (A-20) e Maria do Espírito Santo (A-21); casado com Francelina Alfredo (A-11).",
+      "tags": [
+        "Brasil"
+      ],
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "A-11",
+      "ahnentafel": 11,
+      "generation": 4,
+      "branch": "Chrispiniano & Alfredo",
+      "displayName": "Francelina Alfredo",
+      "givenName": "Francelina",
+      "surname": "Alfredo",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "itabera_sp",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Bisavó paterna (Falecida). Mãe de Maria dos Santos Alfredo / Paula (A-5), confirmada como testemunha/mãe no casamento de 28 mar 1953 em Itaberá, São Paulo (ark:/61903/1:1:6X84-G854). Casada com Firmino Chrispiniano Ro... (A-10); filha de José Alfredo (A-22) e Maria Alfredo (A-23).",
+      "tags": [
+        "Brasil"
+      ],
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "A-12",
+      "ahnentafel": 12,
+      "generation": 4,
+      "branch": "Gouveia & Nunes",
+      "displayName": "José da Silva Gouveia",
+      "givenName": "José",
+      "surname": "Gouveia",
+      "sex": "M",
+      "isLiving": false,
+      "birth": {
+        "raw": "23 Nov 1910",
+        "qualifier": "exact",
+        "earliestYear": 1910,
+        "latestYear": 1910,
+        "sortYear": 1910,
+        "month": 11,
+        "day": 23
+      },
+      "birthPlaceId": "gaia_porto",
+      "death": {
+        "raw": "19 Jul 1988",
+        "qualifier": "exact",
+        "earliestYear": 1988,
+        "latestYear": 1988,
+        "sortYear": 1988,
+        "month": 7,
+        "day": 19
+      },
+      "deathPlaceId": "itapeva_sp",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Bisavô materno (FS PID: GDCZ-MNP). Nascido em 23 nov 1910 em Santa Marinha, Vila Nova de Gaia, Porto, Portugal; filho de Evaristo da Silva Gouvea (A-24, GZZS-9G8) e Arminda Joaquina Nunes (A-25, GDCW-54B). Imigrou para São Paulo, Brasil em 1920. Casou-se com Celeste Marques (A-13, 1914–1995) em 31 jan 1931 em Faxina (Itapeva), São Paulo (5 filhos listados, incluindo Adelino da Silva Goveia A-6). Faleceu em 19 jul 1988 em Itapeva, São Paulo, onde foi sepultado. 19 fontes no FamilySearch.",
+      "tags": [
+        "FS:GDCZ-MNP",
+        "Portugal"
+      ],
+      "significance": {
+        "tier": 2,
+        "label": "Ponte Portugal–Brasil",
+        "reason": "Nascido em Vila Nova de Gaia (1910), chegou ao Brasil em 1920.",
+        "score": 92
+      },
+      "notableHighlight": "Nascido em Vila Nova de Gaia (1910), chegou ao Brasil em 1920.",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-13",
+      "ahnentafel": 13,
+      "generation": 4,
+      "branch": "Marques & Pereira",
+      "displayName": "Celeste Marques",
+      "givenName": "Celeste",
+      "surname": "Marques",
+      "sex": "F",
+      "isLiving": false,
+      "birth": {
+        "raw": "16 Dec 1914",
+        "qualifier": "exact",
+        "earliestYear": 1914,
+        "latestYear": 1914,
+        "sortYear": 1914,
+        "month": 12,
+        "day": 16
+      },
+      "birthPlaceId": "baracal_guarda",
+      "death": {
+        "raw": "25 Jul 1995",
+        "qualifier": "exact",
+        "earliestYear": 1995,
+        "latestYear": 1995,
+        "sortYear": 1995,
+        "month": 7,
+        "day": 25
+      },
+      "deathPlaceId": "itapeva_sp",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Bisavó materna (FS PID: GDCW-Y6F). Nascida em 16 dez 1914 em Baraçal, Celorico da Beira, Guarda, Portugal; filha de José Marques (A-26, GDCW-T1Z) e Alzira de Jesus Pereira (A-27, G8QM-4GV). Casou-se com José Da Silva Gouvea (A-12, GDCZ-MNP) em 31 jan 1931 em Faxina (Itapeva), São Paulo (5 filhos listados, incluindo Adelino da Silva Goveia A-6). Faleceu em 25 jul 1995 em Itapeva, São Paulo (80 anos), onde foi sepultada.",
+      "tags": [
+        "FS:GDCW-Y6F",
+        "Portugal",
+        "Retrato"
+      ],
+      "significance": {
+        "tier": 2,
+        "label": "De Baraçal a Itapeva",
+        "reason": "Nascida em Celorico da Beira (1914), casada com José em Faxina (1931).",
+        "score": 90
+      },
+      "notableHighlight": "Nascida em Celorico da Beira (1914), casada com José em Faxina (1931).",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-14",
+      "ahnentafel": 14,
+      "generation": 4,
+      "branch": "Nicácio & Pinheiro",
+      "displayName": "Pedro Nicácio da Silva",
+      "givenName": "Pedro",
+      "surname": "Silva",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "itapeva_sp",
+      "deathPlaceId": "itapeva_sp",
+      "epistemic": "candidate",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Bisavô materno (Falecido). Filho de Joaquim Nicácio da Rocha (A-28) e Felisbina Maria de Ramos (A-29); casado com Maria Isaura da Silva (A-15, 1915–Falecida). Âncora em Itapeva/Guapiara, SP: leis municipais nº 1.936/2003, 2.070/2003 e 2.702/2007 oficializam o \"Bairro dos Nicácios\" (Código R. 147) na zona rural de Itapeva.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-15",
+      "ahnentafel": 15,
+      "generation": 4,
+      "branch": "Nicácio & Pinheiro",
+      "displayName": "Maria Isaura da Silva",
+      "givenName": "Maria",
+      "surname": "Silva",
+      "sex": "F",
+      "isLiving": false,
+      "birth": {
+        "raw": "1915",
+        "qualifier": "exact",
+        "earliestYear": 1915,
+        "latestYear": 1915,
+        "sortYear": 1915
+      },
+      "birthPlaceId": "itapeva_sp",
+      "deathPlaceId": "itapeva_sp",
+      "epistemic": "candidate",
+      "researchStatus": "partial",
+      "confidence": "medium",
+      "summary": "Bisavó materna (1915–Falecida). Filha de João Pinheiro Rodr... (A-30) e Adélia Pinheiro (A-31); casada com Pedro Nicácio da Silva (A-14).",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-16",
+      "ahnentafel": 16,
+      "generation": 5,
+      "branch": "Paula & Cruz",
+      "displayName": "João Batista de Paula",
+      "givenName": "João",
+      "surname": "Paula",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "itapeva_sp",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Trisavô paterno (Falecido). Cartão FS: \"João Batista de Paula\"; casado com Onória Maria da Conceição (A-17); pai de José de Paula (A-8). Sem pais cadastrados na árvore logada do FamilySearch.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-17",
+      "ahnentafel": 17,
+      "generation": 5,
+      "branch": "Paula & Cruz",
+      "displayName": "Onória Maria da Conceição",
+      "givenName": "Onória",
+      "surname": "Conceição",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "itapeva_sp",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Trisavó paterna (Falecida). Cartão FS: \"Onoria Maria da Conce...\"; casada com João Batista de Paula (A-16); mãe de José de Paula (A-8). Sem pais cadastrados na árvore logada do FamilySearch.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-18",
+      "ahnentafel": 18,
+      "generation": 5,
+      "branch": "Paula & Cruz",
+      "displayName": "José Bento Cezário",
+      "givenName": "José",
+      "surname": "Cezário",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "itabera_sp",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Trisavô paterno (Falecido). Cartão FS: \"José Bento Cezario\"; casado com Geraldina Maria Conceição (A-19); pai de Joana Maria da Cruz (A-9). Sem pais cadastrados na árvore logada do FamilySearch.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-19",
+      "ahnentafel": 19,
+      "generation": 5,
+      "branch": "Paula & Cruz",
+      "displayName": "Geraldina Maria da Conceição",
+      "givenName": "Geraldina",
+      "surname": "Conceição",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "itabera_sp",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Trisavó paterna (Falecida). Cartão FS: \"Geraldina Maria Conceição\"; casada com José Bento Cezário (A-18); mãe de Joana Maria da Cruz (A-9). Sem pais cadastrados na árvore logada do FamilySearch.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-20",
+      "ahnentafel": 20,
+      "generation": 5,
+      "branch": "Chrispiniano & Alfredo",
+      "displayName": "João Bento dos Santos",
+      "givenName": "João",
+      "surname": "Santos",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "itabera_sp",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Trisavô paterno (Falecido). Cartão FS: \"João Bento dos Sant...\"; casado com Maria do Espírito Santo (A-21); pai de Firmino Chrispiniano Ro... (A-10). Possui selo azul (registro sugerido) no FS, mas sem pais cadastrados.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-21",
+      "ahnentafel": 21,
+      "generation": 5,
+      "branch": "Chrispiniano & Alfredo",
+      "displayName": "Maria do Espírito Santo",
+      "givenName": "Maria",
+      "surname": "Santo",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "itabera_sp",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Trisavó paterna (Falecida). Cartão FS: \"Maria do Espírito Santo\"; casada com João Bento dos Santos (A-20); mãe de Firmino Chrispiniano Ro... (A-10). Possui selo azul (registro sugerido) no FS, mas sem pais cadastrados.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-22",
+      "ahnentafel": 22,
+      "generation": 5,
+      "branch": "Chrispiniano & Alfredo",
+      "displayName": "José Alfredo",
+      "givenName": "José",
+      "surname": "Alfredo",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "itabera_sp",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Father of Francelina Alfredo (A-11). Verbatim FS card: \"José Alfredo\"; married to Maria Alfredo (A-23). Upward ^ arrow confirms Gen 6 parents (A-44/A-45). Excluded homonyms G9GL-RQ7 and 99L9-X1G.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-23",
+      "ahnentafel": 23,
+      "generation": 5,
+      "branch": "Chrispiniano & Alfredo",
+      "displayName": "Maria Alfredo",
+      "givenName": "Maria",
+      "surname": "Alfredo",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "itabera_sp",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Mother of Francelina Alfredo (A-11). Verbatim FS card: \"Maria Alfredo\"; married to José Alfredo (A-22). Upward ^ arrow confirms Gen 6 parents (A-46/A-47). Excluded homonyms KWV5-13Z, GWYF-QTB, PHFM-3GP.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-24",
+      "ahnentafel": 24,
+      "generation": 5,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Evaristo da Silva Gouvea",
+      "givenName": "Evaristo",
+      "surname": "Gouvea",
+      "sex": "M",
+      "isLiving": false,
+      "birth": {
+        "raw": "20 May 1884",
+        "qualifier": "exact",
+        "earliestYear": 1884,
+        "latestYear": 1884,
+        "sortYear": 1884,
+        "month": 5,
+        "day": 20
+      },
+      "birthPlaceId": "fornos_cpv",
+      "death": {
+        "raw": "11 May 1958",
+        "qualifier": "exact",
+        "earliestYear": 1958,
+        "latestYear": 1958,
+        "sortYear": 1958,
+        "month": 5,
+        "day": 11
+      },
+      "deathPlaceId": "itapeva_sp",
+      "burialPlaceId": "itapeva_sp",
+      "occupation": "Agulheiro dos caminhos de ferro",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Trisavô materno (FS PID: GZZS-9G8). Nascido em 20 mai 1884 em Fornos, Castelo de Paiva, Aveiro, Portugal; filho de Luíz da Silva Gouveia (A-48, GZZS-MSG) e Teresa de Sousa (A-49, GZZS-S4J). Casou-se com Arminda Joaquina Nunes (A-25, GDCW-54B) em 6 nov 1909 em Fornos. Agulheiro dos caminhos de ferro em Mafamude (Vila Nova de Gaia, Porto) em 1909. Também casado com Ana Moutinha (G7PT-3ZC) — filho Miguel da Silva Gouvêa (nasc. 1916) é homenageado na Rua Miguel da Silva Gouvêa em Itapeva (Lei 10/1975 e Projeto de Lei 26/2002). Faleceu em 11 mai 1958 em Itapeva, SP (73 anos). 29 fontes.",
+      "tags": [
+        "FS:GZZS-9G8",
+        "Portugal",
+        "Retrato"
+      ],
+      "significance": {
+        "tier": 1,
+        "label": "Pioneiro da Travessia",
+        "reason": "Agulheiro ferroviário em Gaia (1909) que emigrou para Itapeva, SP.",
+        "score": 98
+      },
+      "notableHighlight": "Agulheiro ferroviário em Gaia (1909) que emigrou para Itapeva, SP.",
+      "sourceIds": [
+        "src_itapeva_leis",
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-25",
+      "ahnentafel": 25,
+      "generation": 5,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Arminda Joaquina Nunes",
+      "givenName": "Arminda",
+      "surname": "Nunes",
+      "sex": "F",
+      "isLiving": false,
+      "birth": {
+        "raw": "3 Aug 1884",
+        "qualifier": "exact",
+        "earliestYear": 1884,
+        "latestYear": 1884,
+        "sortYear": 1884,
+        "month": 8,
+        "day": 3
+      },
+      "birthPlaceId": "fornos_cpv",
+      "death": {
+        "raw": "6 Sep 1974",
+        "qualifier": "exact",
+        "earliestYear": 1974,
+        "latestYear": 1974,
+        "sortYear": 1974,
+        "month": 9,
+        "day": 6
+      },
+      "deathPlaceId": "sjm_aveiro",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Trisavó materna (FS PID: GDCW-54B). Nascida em 3 ago 1884 em Fornos, Castelo de Paiva, Aveiro, Portugal; filha de Manoel de Sá e Silva (A-50, GD8T-LCR) e Rita Joaquina Nunes (A-51, GD8T-249). Casou-se com Evaristo da Silva Gouvea (A-24, GZZS-9G8) em 6 nov 1909 em Fornos, Castelo de Paiva (filho: José da Silva Gouvea, 1910–1988). Faleceu em 6 set 1974 em São João da Madeira, Aveiro, Portugal (90 anos).",
+      "tags": [
+        "FS:GDCW-54B",
+        "Portugal",
+        "Retrato"
+      ],
+      "significance": {
+        "tier": 2,
+        "label": "Raiz de Castelo de Paiva",
+        "reason": "Nasceu em Fornos (1884) e viveu 90 anos até 1974 em São João da Madeira.",
+        "score": 88
+      },
+      "notableHighlight": "Nasceu em Fornos (1884) e viveu 90 anos até 1974 em São João da Madeira.",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-26",
+      "ahnentafel": 26,
+      "generation": 5,
+      "branch": "Marques & Pereira",
+      "displayName": "José Marques",
+      "givenName": "José",
+      "surname": "Marques",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "baracal_guarda",
+      "death": {
+        "raw": "1914–1916",
+        "qualifier": "between",
+        "earliestYear": 1915,
+        "latestYear": 1915,
+        "sortYear": 1915
+      },
+      "deathPlaceId": "baracal_guarda",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Trisavô materno (FS PID: GDCW-T1Z). Nascido em Baraçal, Celorico da Beira, Guarda, Portugal. Teve ao menos 2 filhas com Alzira de Jesus Pereira (A-27, G8QM-4GV): Celeste Marques (1914–1995) e Lucrécia. Faleceu entre 1914 e 1916. 4 fontes em Brasil, São Paulo, Registro Civil.",
+      "warmWith": "Pesquisar batismo e casamento nos livros paroquiais de Baraçal, Celorico da Beira, Guarda (ADGRD) e nas 4 fontes de Registro Civil SP de GDCW-T1Z.",
+      "tags": [
+        "FS:GDCW-T1Z",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-27",
+      "ahnentafel": 27,
+      "generation": 5,
+      "branch": "Marques & Pereira",
+      "displayName": "Alzira de Jesus Pereira",
+      "givenName": "Alzira",
+      "surname": "Pereira",
+      "sex": "F",
+      "isLiving": false,
+      "birth": {
+        "raw": "7 Nov 1893",
+        "qualifier": "exact",
+        "earliestYear": 1893,
+        "latestYear": 1893,
+        "sortYear": 1893,
+        "month": 11,
+        "day": 7
+      },
+      "birthPlaceId": "sao_joao_monte",
+      "death": {
+        "raw": "1973–1982",
+        "qualifier": "between",
+        "earliestYear": 1977,
+        "latestYear": 1977,
+        "sortYear": 1977
+      },
+      "deathPlaceId": "itapeva_sp",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Trisavó materna (FS PID: G8QM-4GV). Nascida em 7 nov 1893 em São João do Monte, Tondela, Viseu, Portugal; filha de Maria de Jesus Pereira (A-55, 9JC1-YCJ). Mãe de Celeste Marques (A-13, GDCW-Y6F) com José Marques (A-26), e teve 3 filhos com Francisco de Almeida (G8QM-X54). Faleceu entre 1973 e 1982 em Itapeva, São Paulo, Brasil.",
+      "tags": [
+        "FS:G8QM-4GV",
+        "Portugal",
+        "Retrato"
+      ],
+      "significance": {
+        "tier": 2,
+        "label": "De Tondela a Itapeva",
+        "reason": "Nascida em São João do Monte (1893), emigrou para o interior paulista.",
+        "score": 86
+      },
+      "notableHighlight": "Nascida em São João do Monte (1893), emigrou para o interior paulista.",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-28",
+      "ahnentafel": 28,
+      "generation": 5,
+      "branch": "Nicácio & Pinheiro",
+      "displayName": "Joaquim Nicácio da Rocha",
+      "givenName": "Joaquim",
+      "surname": "Rocha",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "itapeva_sp",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Trisavô materno (Falecido). Nome completo confirmado no print da árvore logada do FamilySearch: \"Joaquim Nicacio da Rocha\". Pai de Pedro Nicácio da Silva (A-14); casado com Felisbina Maria de Ramos (A-29). Possui seta ^ de pais (Geração 6) no FamilySearch. Núcleo rural pioneiro \"Bairro dos Nicácios\" (R. 147) oficializado em Itapeva, SP.",
+      "tags": [
+        "Brasil"
+      ],
+      "significance": {
+        "tier": 2,
+        "label": "Núcleo Bairro dos Nicácios",
+        "reason": "Nome associado ao tradicional Bairro dos Nicácios em Itapeva, SP.",
+        "score": 79
+      },
+      "notableHighlight": "Nome associado ao tradicional Bairro dos Nicácios em Itapeva, SP.",
+      "sourceIds": [
+        "src_itapeva_leis"
+      ]
+    },
+    {
+      "id": "A-29",
+      "ahnentafel": 29,
+      "generation": 5,
+      "branch": "Nicácio & Pinheiro",
+      "displayName": "Felisbina Maria de Ramos",
+      "givenName": "Felisbina",
+      "surname": "Ramos",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "itapeva_sp",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Trisavó materna (Falecida). Nome completo confirmado no print da árvore logada do FamilySearch: \"Felisbina Maria de Ramos\" (com ícone de múltiplos relacionamentos). Mãe de Pedro Nicácio da Silva (A-14); casada com Joaquim Nicácio da Rocha (A-28). Possui seta ^ de pais (Geração 6) no FamilySearch.",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-30",
+      "ahnentafel": 30,
+      "generation": 5,
+      "branch": "Nicácio & Pinheiro",
+      "displayName": "João Pinheiro Rodrigues",
+      "givenName": "João",
+      "surname": "Rodrigues",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "itapeva_sp",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Trisavô materno. Cartão FS: \"João Pinheiro R...\" (em Itapeva há núcleo pioneiro \"Pinheiro Rosa\", Projeto de Lei 84/2024 / Lei 5.124/2024 — testar Rodrigues e Rosa no cartório); casado com Adélia Pinheiro (A-31). Possui pais (^) na árvore do FS.",
+      "tags": [
+        "Brasil"
+      ],
+      "sourceIds": [
+        "src_itapeva_leis"
+      ]
+    },
+    {
+      "id": "A-31",
+      "ahnentafel": 31,
+      "generation": 5,
+      "branch": "Nicácio & Pinheiro",
+      "displayName": "Adélia Pinheiro",
+      "givenName": "Adélia",
+      "surname": "Pinheiro",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "itapeva_sp",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Mother of Maria Isaura da Silva (A-15). Verbatim FS card: \"Adelia Pinheiro\"; married to João Pinheiro R... (A-30). Upward ^ arrow confirms Gen 6 parents (A-62/A-63).",
+      "tags": [
+        "Brasil"
+      ]
+    },
+    {
+      "id": "A-48",
+      "ahnentafel": 48,
+      "generation": 6,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Luíz da Silva Gouveia",
+      "givenName": "Luíz",
+      "surname": "Gouveia",
+      "sex": "M",
+      "isLiving": false,
+      "birth": {
+        "raw": "6 Jul 1844",
+        "qualifier": "exact",
+        "earliestYear": 1844,
+        "latestYear": 1844,
+        "sortYear": 1844,
+        "month": 7,
+        "day": 6
+      },
+      "birthPlaceId": "fornos_cpv",
+      "death": {
+        "raw": "18 Mar 1910",
+        "qualifier": "exact",
+        "earliestYear": 1910,
+        "latestYear": 1910,
+        "sortYear": 1910,
+        "month": 3,
+        "day": 18
+      },
+      "deathPlaceId": "fornos_cpv",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Tetravô materno (FS PID: GZZS-MSG). Nascido em 6 jul 1844 em Fornos, Castelo de Paiva, Aveiro, Portugal; filho de Maria Joaquina da Silva Gouveia (A-97, GD68-1BM). Casou-se com Teresa de Sousa (A-49, GZZS-S4J) em 10 fev 1877 em Fornos, Castelo de Paiva (5 filhos: Lucinda 1879, Manuel 1880–1970, Evaristo 1884–1958, Joaquim 1888, Generosa 1892). Faleceu em 18 mar 1910 em Fornos, Castelo de Paiva (65 anos). 13 fontes (Registros Paroquiais de Aveiro e Registro Civil SP).",
+      "warmWith": "Livro de Batismos de Fornos (1837–1859): https://digitarq.arquivos.pt/fileViewer/3d33100d38e948519b42347549c5bbb2?isRepresentation=false (assento 6 jul 1844); Óbitos (1907–1911): https://digitarq.arquivos.pt/fileViewer/f8bdaa6f11384da3b3dc2e0d5cd67767?isRepresentation=false (18 mar 1910).",
+      "tags": [
+        "FS:GZZS-MSG",
+        "Portugal",
+        "Retrato"
+      ],
+      "significance": {
+        "tier": 2,
+        "label": "Tronco Gouveia (1844)",
+        "reason": "6 jul 1844–18 mar 1910 em Fornos; registro paroquial ADAVR identificado.",
+        "score": 84
+      },
+      "notableHighlight": "6 jul 1844–18 mar 1910 em Fornos; registro paroquial ADAVR identificado.",
+      "sourceIds": [
+        "src_adavr_fornos_bat",
+        "src_adavr_fornos_ob",
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-49",
+      "ahnentafel": 49,
+      "generation": 6,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Teresa de Sousa",
+      "givenName": "Teresa",
+      "surname": "Sousa",
+      "sex": "F",
+      "isLiving": false,
+      "birth": {
+        "raw": "4 Apr 1854",
+        "qualifier": "exact",
+        "earliestYear": 1854,
+        "latestYear": 1854,
+        "sortYear": 1854,
+        "month": 4,
+        "day": 4
+      },
+      "birthPlaceId": "sobrado_cpv",
+      "death": {
+        "raw": "1937",
+        "qualifier": "exact",
+        "earliestYear": 1937,
+        "latestYear": 1937,
+        "sortYear": 1937
+      },
+      "deathPlaceId": "fornos_cpv",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Tetravó materna (FS PID: GZZS-S4J). Nascida em 4 abr 1854 em Sobrado, Castelo de Paiva, Aveiro, Portugal; filha de Manuel de Sousa (A-98, GD8R-PWL) e Joana Francisca da Rocha (A-99, GD8T-W2Q). Casou-se com Luíz da Silva Gouveia (A-48, GZZS-MSG) em 10 fev 1877 em Fornos, Castelo de Paiva. Faleceu em 7 jun 1937 em Fornos, Castelo de Paiva (83 anos). 14 fontes.",
+      "tags": [
+        "FS:GZZS-S4J",
+        "Portugal",
+        "Retrato"
+      ],
+      "significance": {
+        "tier": 3,
+        "label": "Raiz Sobrado (1854)",
+        "reason": "Sobrado, Castelo de Paiva; uniu os ramos de Sousa e da Rocha.",
+        "score": 78
+      },
+      "notableHighlight": "Sobrado, Castelo de Paiva; uniu os ramos de Sousa e da Rocha.",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-50",
+      "ahnentafel": 50,
+      "generation": 6,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Manoel de Sá e Silva",
+      "givenName": "Manoel",
+      "surname": "Silva",
+      "sex": "M",
+      "isLiving": false,
+      "birth": {
+        "raw": "29 Dec 1851",
+        "qualifier": "exact",
+        "earliestYear": 1851,
+        "latestYear": 1851,
+        "sortYear": 1851,
+        "month": 12,
+        "day": 29
+      },
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Tetravô materno (FS PID: GD8T-LCR). Manoel de Sá e Silva (\"2º marido\"), nascido em 29 dez 1851 em Fornos, Castelo de Paiva, Aveiro, Portugal; filho de Francisco de Sá e Silva (A-100, GD8T-T7Q) e Anna Joaquina (A-101, GD8T-RKM). Casou-se com Rita Joaquina Nunes (A-51, GD8T-249) em 8 jul 1879 em Fornos (ao menos 3 filhas: Roza 1882, Arminda 1884–1974, Gracinda 1892–1972).",
+      "tags": [
+        "FS:GD8T-LCR",
+        "Portugal",
+        "Retrato"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-51",
+      "ahnentafel": 51,
+      "generation": 6,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Rita Joaquina Nunes",
+      "givenName": "Rita",
+      "surname": "Nunes",
+      "sex": "F",
+      "isLiving": false,
+      "birth": {
+        "raw": "28 Sep 1844",
+        "qualifier": "exact",
+        "earliestYear": 1844,
+        "latestYear": 1844,
+        "sortYear": 1844,
+        "month": 9,
+        "day": 28
+      },
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Tetravó materna (FS PID: GD8T-249). Nascida em 28 set 1844 (Castelo de Paiva, Portugal); filha de Antônio Duarte Cerdeira (A-102) e Maria Joaquina Nunes (A-103); casada com Manoel de Sá e Silva (A-50, GD8T-LCR).",
+      "tags": [
+        "FS:GD8T-249",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-55",
+      "ahnentafel": 55,
+      "generation": 6,
+      "branch": "Marques & Pereira",
+      "displayName": "Maria de Jesus Pereira",
+      "givenName": "Maria",
+      "surname": "Pereira",
+      "sex": "F",
+      "isLiving": false,
+      "birth": {
+        "raw": "24 Jan 1845",
+        "qualifier": "exact",
+        "earliestYear": 1845,
+        "latestYear": 1845,
+        "sortYear": 1845,
+        "month": 1,
+        "day": 24
+      },
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Tetravó materna (FS PID: 9JC1-YCJ). Nascida em 24 jan 1845 em São João do Monte, Tondela, Viseu, Portugal; filha de João Gonçalves da Costa (A-110, 9JC1-YZY) e Maria Pereira (A-111, 9JC1-Y8F). Teve ao menos 2 filhos e 1 filha (Elias Pereira 1878–1903 militar, Maximino Antunes, Alzira de Jesus Pereira 1893–1973/82). 5 fontes em Portugal, Viseu, Registros Paroquiais (1523–1989).",
+      "tags": [
+        "FS:9JC1-YCJ",
+        "Portugal",
+        "Retrato"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-97",
+      "ahnentafel": 97,
+      "generation": 7,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Maria Joaquina da Silva Gouveia",
+      "givenName": "Maria",
+      "surname": "Gouveia",
+      "sex": "F",
+      "isLiving": false,
+      "birth": {
+        "raw": "1804",
+        "qualifier": "exact",
+        "earliestYear": 1804,
+        "latestYear": 1804,
+        "sortYear": 1804
+      },
+      "birthPlaceId": "fornos_cpv",
+      "death": {
+        "raw": "1866",
+        "qualifier": "exact",
+        "earliestYear": 1866,
+        "latestYear": 1866,
+        "sortYear": 1866
+      },
+      "deathPlaceId": "fornos_cpv",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Pentavó materna (FS PID: GD68-1BM, 1804–1866). Mãe de Luíz da Silva Gouveia (A-48, GZZS-MSG) e António Silva Gouveia (G67C-2KB, n. 1849, Fontainhas/Ramalhal, Sobrado); filha de Antônio da Silva (A-194) e Joanna Maria (A-195) em Fornos, Castelo de Paiva, Aveiro, Portugal.",
+      "tags": [
+        "FS:GD68-1BM",
+        "Portugal"
+      ],
+      "significance": {
+        "tier": 2,
+        "label": "Matriarca da Silva Gouveia",
+        "reason": "Mãe de Luíz da Silva Gouveia (1804–1866), âncora da linhagem materna.",
+        "score": 82
+      },
+      "notableHighlight": "Mãe de Luíz da Silva Gouveia (1804–1866), âncora da linhagem materna.",
+      "sourceIds": [
+        "src_adavr_fornos_bat",
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-98",
+      "ahnentafel": 98,
+      "generation": 7,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Manuel de Sousa",
+      "givenName": "Manuel",
+      "surname": "Sousa",
+      "sex": "M",
+      "isLiving": false,
+      "birth": {
+        "raw": "ABT 1798",
+        "qualifier": "about",
+        "earliestYear": 1796,
+        "latestYear": 1800,
+        "sortYear": 1798
+      },
+      "birthPlaceId": "sobrado_cpv",
+      "death": {
+        "raw": "1890",
+        "qualifier": "exact",
+        "earliestYear": 1890,
+        "latestYear": 1890,
+        "sortYear": 1890
+      },
+      "deathPlaceId": "sobrado_cpv",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Pentavô materno (FS PID: GD8R-PWL). Nascido cerca de 1798 em Sobrado, Castelo de Paiva, Aveiro, Portugal; filho de Bernardo José dos Santos (A-196, G67Z-9P6) e Francisca de Sousa (A-197, GDGQ-ZC5). Casou-se com Joana Francisca da Rocha (A-99, GD8T-W2Q) em 20 nov 1843 em Santa Maria de Sardoura, Castelo de Paiva (6 filhos: Elisa 1847–1908, Teresa 1854–1937, Dinis 1857, Joaquina 1862, Inocêncio, +1). Faleceu em 30 ago 1890 em Sobrado, Castelo de Paiva (93 anos). 27 fontes (Registros Paroquiais de Aveiro).",
+      "warmWith": "Livro de Batismos de Sobrado (1787–1818): https://digitarq.arquivos.pt/fileViewer/e26bfa096bd94da89bf9c9e74fbba677?isRepresentation=false (~1798); Casamentos de Santa Maria de Sardoura (1785–1860): https://digitarq.arquivos.pt/fileViewer/fa50ef8cd25d4b65947a6c893d2a1794?isRepresentation=false (20 nov 1843); Óbitos Sobrado (1883–1890): https://digitarq.arquivos.pt/fileViewer/27e3be2d8fc64b7d98469aff9dec7372?isRepresentation=false (30 ago 1890).",
+      "tags": [
+        "FS:GD8R-PWL",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-99",
+      "ahnentafel": 99,
+      "generation": 7,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Joana Francisca da Rocha",
+      "givenName": "Joana",
+      "surname": "Rocha",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "sardoura_cpv",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Pentavó materna (FS PID: GD8T-W2Q). Nascida em Santa Maria de Sardoura, Castelo de Paiva, Aveiro, Portugal; filha de Bernardo \"António ou José\" de Cosme? (A-198, GDGQ-TB2) e Maria Francisca (A-199, GDG7-94C). Casou-se com Manuel de Sousa (A-98, GD8R-PWL) em 20 nov 1843 em Santa Maria de Sardoura. Faleceu em Sobrado, Castelo de Paiva.",
+      "tags": [
+        "FS:GD8T-W2Q",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-100",
+      "ahnentafel": 100,
+      "generation": 7,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Francisco de Sá e Silva",
+      "givenName": "Francisco",
+      "surname": "Silva",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Pentavô materno (FS PID: GD8T-T7Q). Nascido em Fornos, Castelo de Paiva, Aveiro, Portugal; filho de Antonio de Sá (A-200, GDDD-ZQT) e Antonia da Silva (A-201, GDDD-N4M). Casado com Anna Joaquina (A-101, GD8T-RKM).",
+      "tags": [
+        "FS:GD8T-T7Q",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-101",
+      "ahnentafel": 101,
+      "generation": 7,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Anna Joaquina",
+      "givenName": "Anna",
+      "surname": "Joaquina",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Pentavó materna (FS PID: GD8T-RKM). Nascida em Fornos, Castelo de Paiva, Aveiro, Portugal; filha de Jozé de Souza (A-202, GDDD-JYG) e Maria Clara (A-203, GDDD-FQZ). Casada com Francisco de Sá e Silva (A-100, GD8T-T7Q).",
+      "warmWith": "Pesquisar casamento e batismo nos livros de Fornos, Castelo de Paiva (ADAVR / cpv02).",
+      "tags": [
+        "FS:GD8T-RKM",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-102",
+      "ahnentafel": 102,
+      "generation": 7,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Antônio Duarte Cerdeira",
+      "givenName": "Antônio",
+      "surname": "Cerdeira",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Pentavô materno (Falecido). Nome completo confirmado no print da árvore logada do FamilySearch: \"Antônio Duarte Cerdeira\". Pai de Rita Joaquina Nunes (A-51, GD8T-249); casado com Maria Joaquina Nunes (A-103); filho de Jozé Nunes (A-204) e Antônia Jo... (A-205).",
+      "tags": [
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-103",
+      "ahnentafel": 103,
+      "generation": 7,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Maria Joaquina Nunes",
+      "givenName": "Maria",
+      "surname": "Nunes",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Pentavó materna (Falecida). Nome completo confirmado no print da árvore logada do FamilySearch: \"Maria Joaquina Nunes\". Mãe de Rita Joaquina Nunes (A-51, GD8T-249); casada com Antônio Duarte Cerdeira (A-102).",
+      "tags": [
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-110",
+      "ahnentafel": 110,
+      "generation": 7,
+      "branch": "Marques & Pereira",
+      "displayName": "João Gonçalves da Costa",
+      "givenName": "João",
+      "surname": "Costa",
+      "sex": "M",
+      "isLiving": false,
+      "birth": {
+        "raw": "1807",
+        "qualifier": "exact",
+        "earliestYear": 1807,
+        "latestYear": 1807,
+        "sortYear": 1807
+      },
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Pentavô materno (FS PID: 9JC1-YZY). Nascido em 1807 em São João do Monte, Tondela, Viseu, Portugal; filho de Manoel Jozé Gonçalves (A-220, 9XL9-3DS) e Maria Joaquina de Jesus (A-221, G448-59B). Casou-se com Maria Pereira (A-111, 9JC1-Y8F) em 9 jan 1844 em São João do Monte (ao menos 5 filhas: Maria de Jesus Pereira 1845, Emília, Belarmina 1850, Joaquina 1853, Anna da Piedade).",
+      "tags": [
+        "FS:9JC1-YZY",
+        "Portugal",
+        "Retrato"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-111",
+      "ahnentafel": 111,
+      "generation": 7,
+      "branch": "Marques & Pereira",
+      "displayName": "Maria Pereira",
+      "givenName": "Maria",
+      "surname": "Pereira",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "documented",
+      "researchStatus": "complete",
+      "confidence": "high",
+      "summary": "Pentavó materna (FS PID: 9JC1-Y8F). Nascida em São João do Monte, Tondela, Viseu, Portugal; filha de Manoel Gonçalves (A-222, 9JC1-J9S) e Anna Maria Henriques Pereira (A-223, 9JC1-J9K). Casou-se com João Gonçalves da Costa (A-110, 9JC1-YZY) em 9 jan 1844 em São João do Monte.",
+      "tags": [
+        "FS:9JC1-Y8F",
+        "Portugal",
+        "Retrato"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-194",
+      "ahnentafel": 194,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Antônio da Silva",
+      "givenName": "Antônio",
+      "surname": "Silva",
+      "sex": "M",
+      "isLiving": false,
+      "birth": {
+        "raw": "11 Nov 1774",
+        "qualifier": "exact",
+        "earliestYear": 1774,
+        "latestYear": 1774,
+        "sortYear": 1774,
+        "month": 11,
+        "day": 11
+      },
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Hexavô materno (FS PID: G67C-VNK). Nascido em 11 nov 1774 em Fornos, Castelo de Paiva, Aveiro, Portugal; filho de José da Silva (A-388, G67C-LHD) e Engrácia da Silva (A-389, G67C-FYZ). Pai de Maria Joaquina da Silva Gouveia (A-97, GD68-1BM, 1804–1866) com Joanna Maria (A-195, G67C-2QR).",
+      "tags": [
+        "FS:G67C-VNK",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-195",
+      "ahnentafel": 195,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Joanna Maria",
+      "givenName": "Joanna",
+      "surname": "Maria",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Hexavó materna (FS PID: G67C-2QR). Filha de Manuel Monteyro (A-390) e Joanna Maria (A-391) — ambos com seta ^ de pais no FamilySearch! Mãe de Maria Joaquina da Silva Gouveia (A-97, GD68-1BM, 1804–1866) com António da Silva (A-194, G67C-VNK).",
+      "tags": [
+        "FS:G67C-2QR",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-196",
+      "ahnentafel": 196,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Bernardo José dos Santos",
+      "givenName": "Bernardo",
+      "surname": "Santos",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "sobrado_cpv",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Hexavô materno (FS PID: G67Z-9P6). Casado com Francisca de Sousa (A-197, GDGQ-ZC5) em Sobrado, Castelo de Paiva, Aveiro, Portugal (6 filhos, incluindo Manuel de Sousa c. 1798–1890).",
+      "tags": [
+        "FS:G67Z-9P6",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-197",
+      "ahnentafel": 197,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Francisca de Sousa",
+      "givenName": "Francisca",
+      "surname": "Sousa",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "sobrado_cpv",
+      "deathPlaceId": "sobrado_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Hexavó materna (FS PID: GDGQ-ZC5). Nascida e falecida em Sobrado, Castelo de Paiva, Aveiro, Portugal. Teve ao menos 3 filhos e 3 filhas com Bernardo José dos Santos (A-196, G67Z-9P6): João (1798–1878), Manuel (c. 1798–1890), Custódia (1803–1873), Josefa (1809–1889), Ana e +1.",
+      "warmWith": "Pesquisar batismo e casamento de Francisca de Sousa e Bernardo José dos Santos (~1770–1797) nos livros paroquiais de Sobrado, Castelo de Paiva (Arquivo Distrital de Aveiro / tombo.pt).",
+      "tags": [
+        "FS:GDGQ-ZC5",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-198",
+      "ahnentafel": 198,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Bernardo 'António ou José' de Cosme?",
+      "givenName": "Bernardo",
+      "surname": "Cosme?",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "sardoura_cpv",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Hexavô materno (FS PID: GDGQ-TB2). Pai de Joana Francisca da Rocha (A-99, GD8T-W2Q); casado com Maria Francisca (A-199, GDG7-94C).",
+      "tags": [
+        "FS:GDGQ-TB2",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-199",
+      "ahnentafel": 199,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Maria Francisca",
+      "givenName": "Maria",
+      "surname": "Francisca",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "sardoura_cpv",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Hexavó materna (FS PID: GDG7-94C). Mãe de Joana Francisca da Rocha (A-99, GD8T-W2Q); casada com Bernardo de Cosme? (A-198, GDGQ-TB2).",
+      "tags": [
+        "FS:GDG7-94C",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-200",
+      "ahnentafel": 200,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Antonio de Sá",
+      "givenName": "Antonio",
+      "surname": "Sá",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Hexavô materno (FS PID: GDDD-ZQT). Pai de Francisco de Sá e Silva (A-100, GD8T-T7Q); casado com Antonia da Silva (A-201, GDDD-N4M) em Fornos, Castelo de Paiva, Aveiro, Portugal.",
+      "warmWith": "Pesquisar livros paroquiais de Fornos, Castelo de Paiva (ADAVR / cpv02).",
+      "tags": [
+        "FS:GDDD-ZQT",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-201",
+      "ahnentafel": 201,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Antonia da Silva",
+      "givenName": "Antonia",
+      "surname": "Silva",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Hexavó materna (FS PID: GDDD-N4M). Mãe de Francisco de Sá e Silva (A-100, GD8T-T7Q); casada com Antonio de Sá (A-200, GDDD-ZQT) em Fornos, Castelo de Paiva, Aveiro, Portugal.",
+      "warmWith": "Pesquisar livros paroquiais de Fornos, Castelo de Paiva (ADAVR / cpv02).",
+      "tags": [
+        "FS:GDDD-N4M",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-202",
+      "ahnentafel": 202,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Jozé de Souza",
+      "givenName": "Jozé",
+      "surname": "Souza",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Hexavô materno (FS PID: GDDD-JYG). Pai de Anna Joaquina (A-101, GD8T-RKM); casado com Maria Clara (A-203, GDDD-FQZ) em Fornos, Castelo de Paiva, Aveiro, Portugal.",
+      "tags": [
+        "FS:GDDD-JYG",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-203",
+      "ahnentafel": 203,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Maria Clara",
+      "givenName": "Maria",
+      "surname": "Clara",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Hexavó materna (FS PID: GDDD-FQZ). Mãe de Anna Joaquina (A-101, GD8T-RKM); casada com Jozé de Souza (A-202, GDDD-JYG) em Fornos, Castelo de Paiva, Aveiro, Portugal.",
+      "tags": [
+        "FS:GDDD-FQZ",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-204",
+      "ahnentafel": 204,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Jozé Nunes",
+      "givenName": "Jozé",
+      "surname": "Nunes",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Hexavô materno (Falecido). Grafia exata confirmada no print da árvore logada do FamilySearch: \"Jozé Nunes\". Pai de Antônio Duarte Cerdeira (A-102); casado com Antônia Jo... (A-205). Possui seta ^ de pais (Geração 9) no FamilySearch!",
+      "tags": [
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-205",
+      "ahnentafel": 205,
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Antônia Jo...",
+      "givenName": "Antônia",
+      "surname": "Jo...",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Mother of Antônio Duarte Cer... (A-102). Married to José Nunes (A-204). Top row of uploaded FS screenshot (Gen 8).",
+      "tags": [
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-220",
+      "ahnentafel": 220,
+      "generation": 8,
+      "branch": "Marques & Pereira",
+      "displayName": "Manoel Jozé Gonçalves",
+      "givenName": "Manoel",
+      "surname": "Gonçalves",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Hexavô materno (FS PID: 9XL9-3DS). Pai de João Gonçalves da Costa (A-110, 9JC1-YZY); casado com Maria Joaquina de Jesus (A-221, G448-59B) em São João do Monte, Tondela, Viseu, Portugal.",
+      "warmWith": "Pesquisar livros paroquiais de São João do Monte, Tondela, Viseu (Arquivo Distrital de Viseu / tombo.pt).",
+      "tags": [
+        "FS:9XL9-3DS",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-221",
+      "ahnentafel": 221,
+      "generation": 8,
+      "branch": "Marques & Pereira",
+      "displayName": "Maria Joaquina de Jesus",
+      "givenName": "Maria",
+      "surname": "Jesus",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Hexavó materna (FS PID: G448-59B). Nascida em São João do Monte, Tondela, Viseu, Portugal; filha de José Gonçalvez (A-442, G5FC-KTN) e Maria Gonçalvez (A-443, PS68-44W). Casada com Manoel Jozé Gonçalves (A-220, 9XL9-3DS; 29 fontes). Faleceu antes de 1834.",
+      "warmWith": "Pesquisar livros paroquiais de São João do Monte, Tondela, Viseu (ADVIS / tombo.pt).",
+      "tags": [
+        "FS:G448-59B",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-222",
+      "ahnentafel": 222,
+      "generation": 8,
+      "branch": "Marques & Pereira",
+      "displayName": "Manoel Gonçalves",
+      "givenName": "Manoel",
+      "surname": "Gonçalves",
+      "sex": "M",
+      "isLiving": false,
+      "birth": {
+        "raw": "12 Feb 1826",
+        "qualifier": "exact",
+        "earliestYear": 1826,
+        "latestYear": 1826,
+        "sortYear": 1826,
+        "month": 2,
+        "day": 12
+      },
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Hexavô materno (FS PID: 9JC1-J9S). Nascido em 12 fev 1826 em São João do Monte, Tondela, Viseu, Portugal (nota: data conflita com casamento em 20 fev 1827 — conferir assento original!); filho de Antónia Maria de Arede (A-445, 9JC5-L3B) e irmão de Joze Gonçalvez (GR68-HZC, n. 1808). Casou-se com Anna Maria Henriques Pereira (A-223, 9JC1-J9K) em 20 fev 1827 em São João do Monte (12 filhos). 29 fontes.",
+      "tags": [
+        "FS:9JC1-J9S",
+        "Portugal",
+        "Retrato"
+      ],
+      "contradictions": [
+        {
+          "id": "c_a222_marriage",
+          "title": "Conflito de ano de nascimento vs. casamento",
+          "claim": "Nascimento registrado como 12 fev 1826, mas casamento listado em 20 fev 1827.",
+          "resolution": "Pendente de revisão do assento paroquial original de São João do Monte (Viseu).",
+          "status": "open"
+        }
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-223",
+      "ahnentafel": 223,
+      "generation": 8,
+      "branch": "Marques & Pereira",
+      "displayName": "Anna Maria Henriques Pereira",
+      "givenName": "Anna",
+      "surname": "Pereira",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Hexavó materna (FS PID: 9JC1-J9K). Filha de Antonio Fernandes das Neves (A-446, KHJ1-W4V) e Joanna Fernandez Antunes (A-447, 9JC1-DV8). Casou-se com Manoel Gonçalves (A-222, 9JC1-J9S) em 20 fev 1827 em São João do Monte, Tondela, Viseu, Portugal (12 filhos). Nota: ano 1831 exibido no índice é erro de indexação do FamilySearch.",
+      "warmWith": "Verificar assento de casamento de 20 fev 1827 em São João do Monte, Tondela, Viseu para corrigir datas de nascimento.",
+      "tags": [
+        "FS:9JC1-J9K",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-388",
+      "ahnentafel": 388,
+      "generation": 9,
+      "branch": "Gouveia & Nunes",
+      "displayName": "José da Silva",
+      "givenName": "José",
+      "surname": "Silva",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Heptavô materno — Geração 9 (FS PID: G67C-LHD). Nascido em Fornos, Castelo de Paiva, Aveiro, Portugal; filho de João Pinto (A-776, G67C-F8F) e Maria da Silva (A-777, G67C-JJF). Pai de António da Silva (A-194, G67C-VNK, n. 11 nov 1774) com Engrácia da Silva (A-389, G67C-FYZ).",
+      "tags": [
+        "FS:G67C-LHD",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-389",
+      "ahnentafel": 389,
+      "generation": 9,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Engrácia da Silva",
+      "givenName": "Engrácia",
+      "surname": "Silva",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Heptavó materna — Geração 9 (FS PID: G67C-FYZ). Nascida em Fornos, Castelo de Paiva, Aveiro, Portugal; filha de João da Silva (A-778, G67C-2PH) e Maria da Silva (A-779, G67C-8JQ). Mãe de António da Silva (A-194, G67C-VNK, n. 11 nov 1774) com José da Silva (A-388, G67C-LHD).",
+      "tags": [
+        "FS:G67C-FYZ",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-390",
+      "ahnentafel": 390,
+      "generation": 9,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Manuel Monteyro",
+      "givenName": "Manuel",
+      "surname": "Monteyro",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Heptavô materno — Geração 9 (PID visível no print, parcialmente ilegível). Pai de Joanna Maria (A-195, G67C-2QR); casado com Joanna Maria (A-391). Possui seta ^ de pais no FamilySearch (Geração 10 ainda não aberta).",
+      "warmWith": "Abrir o cartão de Manuel Monteyro na árvore logada do FamilySearch e enviar o print da Geração 10.",
+      "tags": [
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-391",
+      "ahnentafel": 391,
+      "generation": 9,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Joanna Maria",
+      "givenName": "Joanna",
+      "surname": "Maria",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Heptavó materna — Geração 9 (PID visível no print, parcialmente ilegível). Mãe de Joanna Maria (A-195, G67C-2QR); casada com Manuel Monteyro (A-390). Possui seta ^ de pais no FamilySearch (Geração 10 ainda não aberta).",
+      "warmWith": "Abrir o cartão de Joanna Maria (esposa de Manuel Monteyro) na árvore logada do FamilySearch e enviar o print da Geração 10.",
+      "tags": [
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-442",
+      "ahnentafel": 442,
+      "generation": 9,
+      "branch": "Marques & Pereira",
+      "displayName": "José Gonçalvez",
+      "givenName": "José",
+      "surname": "Gonçalvez",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Heptavô materno (FS PID: G5FC-KTN). Pai de Maria Joaquina de Jesus (A-221, G448-59B) em São João do Monte, Tondela, Viseu, Portugal (século XVIII); casado com Maria Gonçalvez (A-443, PS68-44W).",
+      "warmWith": "Pesquisar livros paroquiais de São João do Monte, Tondela, Viseu (ADVIS).",
+      "tags": [
+        "FS:G5FC-KTN",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-443",
+      "ahnentafel": 443,
+      "generation": 9,
+      "branch": "Marques & Pereira",
+      "displayName": "Maria Gonçalvez",
+      "givenName": "Maria",
+      "surname": "Gonçalvez",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Heptavó materna (FS PID: PS68-44W). Mãe de Maria Joaquina de Jesus (A-221, G448-59B) em São João do Monte, Tondela, Viseu, Portugal (século XVIII); casada com José Gonçalvez (A-442, G5FC-KTN).",
+      "warmWith": "Pesquisar livros paroquiais de São João do Monte, Tondela, Viseu (ADVIS).",
+      "tags": [
+        "FS:PS68-44W",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-444",
+      "ahnentafel": 444,
+      "generation": 9,
+      "branch": "Marques & Pereira",
+      "displayName": "Pai não identificado (de Manoel Gonçalves)",
+      "givenName": "Pai",
+      "surname": "identificado",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "macieira_alcoba",
+      "epistemic": "disputed",
+      "researchStatus": "cold",
+      "confidence": "low",
+      "summary": "Nota de correção: Joze Gonçalvez (GR68-HZC, n. 4 mar 1808) é IRMÃO (não pai) de Manoel Gonçalves (A-222, 9JC1-J9S) — ambos filhos de Antónia Maria de Arede (A-445, 9JC5-L3B).",
+      "warmWith": "Pesquisar batismo e casamento nos livros paroquiais de São João do Monte, Tondela, Viseu (ADVIS).",
+      "tags": [
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-445",
+      "ahnentafel": 445,
+      "generation": 9,
+      "branch": "Marques & Pereira",
+      "displayName": "Antónia Maria de Arede",
+      "givenName": "Antónia",
+      "surname": "Arede",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "macieira_alcoba",
+      "death": {
+        "raw": "19 Aug 1818",
+        "qualifier": "exact",
+        "earliestYear": 1818,
+        "latestYear": 1818,
+        "sortYear": 1818,
+        "month": 8,
+        "day": 19
+      },
+      "deathPlaceId": "macieira_alcoba",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Heptavó materna (FS PID: 9JC5-L3B). Nascida em Macieira de Alcoba, Águeda, Aveiro, Portugal; filha de Manoel Joze (A-890, GR6Z-7N4) e Maria Dominguez de Arede (A-891, GR6Z-XBR). Casou-se com Jozé Gonçalves em 11 jun 1799 em São João do Monte, Tondela, Viseu; mãe de Manoel Gonçalves (A-222, 9JC1-J9S) e Joze Gonçalvez (GR68-HZC, n. 1808). Faleceu em 19 ago 1818 em São João do Monte, Tondela, Viseu, Portugal.",
+      "warmWith": "Pesquisar batismo e casamento nos livros paroquiais de São João do Monte, Tondela, Viseu (ADVIS).",
+      "tags": [
+        "FS:9JC5-L3B",
+        "Portugal"
+      ],
+      "significance": {
+        "tier": 3,
+        "label": "Raiz em Macieira de Alcoba",
+        "reason": "Conecta o ramo Tondela ao concelho de Águeda, Aveiro (século XVIII).",
+        "score": 74
+      },
+      "notableHighlight": "Conecta o ramo Tondela ao concelho de Águeda, Aveiro (século XVIII).",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-446",
+      "ahnentafel": 446,
+      "generation": 9,
+      "branch": "Marques & Pereira",
+      "displayName": "Antonio Fernandes das Neves",
+      "givenName": "Antonio",
+      "surname": "Neves",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Heptavô materno (FS PID: KHJ1-W4V). Casou-se com Joanna Fernandez Antunes (A-447, 9JC1-DV8) em 12 mai 1789 em São João do Monte, Tondela, Viseu, Portugal. ALERTA DE FUSÃO ERRADA NO FS: o perfil mistura erroneamente um homônimo nascido em 1844 em Pombal, Leiria (filho de Jose João e Maria Joaquina Domingues) — pais de 1844 NÃO foram anexados.",
+      "warmWith": "Conferir o assento original de casamento de 12 mai 1789 em São João do Monte, Tondela, Viseu (ADVIS) para identificar os verdadeiros pais do século XVIII.",
+      "tags": [
+        "FS:KHJ1-W4V",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-447",
+      "ahnentafel": 447,
+      "generation": 9,
+      "branch": "Marques & Pereira",
+      "displayName": "Joanna Fernandez Antunes",
+      "givenName": "Joanna",
+      "surname": "Antunes",
+      "sex": "F",
+      "isLiving": false,
+      "birth": {
+        "raw": "30 Mar 1761",
+        "qualifier": "exact",
+        "earliestYear": 1761,
+        "latestYear": 1761,
+        "sortYear": 1761,
+        "month": 3,
+        "day": 30
+      },
+      "birthPlaceId": "portugal_general",
+      "epistemic": "strongly_supported",
+      "researchStatus": "partial",
+      "confidence": "high",
+      "summary": "Heptavó materna (FS PID: 9JC1-DV8). Nascida em 30 mar 1761 em Portugal; filha vinculada a Francisco Fernandes (A-894, 9JCB-LP5) e Jozefa Maria (A-895, 9JCB-4J3). Casou-se com Antonio Fernandes (A-446, KHJ1-W4V) em 12 mai 1789 em São João do Monte, Tondela, Viseu, Portugal. 22 fontes no FamilySearch.",
+      "tags": [
+        "FS:9JC1-DV8",
+        "Portugal"
+      ],
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "A-776",
+      "ahnentafel": 776,
+      "generation": 10,
+      "branch": "Gouveia & Nunes",
+      "displayName": "João Pinto",
+      "givenName": "João",
+      "surname": "Pinto",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Octavô materno — Geração 10 (FS PID: G67C-F8F). Pai de José da Silva (A-388, G67C-LHD) em Fornos, Castelo de Paiva, Aveiro, Portugal; casado com Maria da Silva (A-777, G67C-JJF). Início do século XVIII.",
+      "warmWith": "Pesquisar livros paroquiais de Fornos, Castelo de Paiva, Aveiro (ADAVR / cpv02).",
+      "tags": [
+        "FS:G67C-F8F",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-777",
+      "ahnentafel": 777,
+      "generation": 10,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Maria da Silva",
+      "givenName": "Maria",
+      "surname": "Silva",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Octavó materna — Geração 10 (FS PID: G67C-JJF). Nascida em Fornos, Castelo de Paiva, Aveiro, Portugal; mãe de José da Silva (A-388, G67C-LHD); casada com João Pinto (A-776, G67C-F8F). Início do século XVIII.",
+      "warmWith": "Pesquisar livros paroquiais de Fornos, Castelo de Paiva, Aveiro (ADAVR / cpv02).",
+      "tags": [
+        "FS:G67C-JJF",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-778",
+      "ahnentafel": 778,
+      "generation": 10,
+      "branch": "Gouveia & Nunes",
+      "displayName": "João da Silva",
+      "givenName": "João",
+      "surname": "Silva",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Octavô materno — Geração 10 (FS PID: G67C-2PH). Pai de Engrácia da Silva (A-389, G67C-FYZ) em Fornos, Castelo de Paiva, Aveiro, Portugal; casado com Maria da Silva (A-779, G67C-8JQ). Início do século XVIII.",
+      "warmWith": "Pesquisar livros paroquiais de Fornos, Castelo de Paiva, Aveiro (ADAVR / cpv02).",
+      "tags": [
+        "FS:G67C-2PH",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-779",
+      "ahnentafel": 779,
+      "generation": 10,
+      "branch": "Gouveia & Nunes",
+      "displayName": "Maria da Silva",
+      "givenName": "Maria",
+      "surname": "Silva",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "fornos_cpv",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Octavó materna — Geração 10 (FS PID: G67C-8JQ). Mãe de Engrácia da Silva (A-389, G67C-FYZ) em Fornos, Castelo de Paiva, Aveiro, Portugal; casada com João da Silva (A-778, G67C-2PH). 4 fontes em Portugal, Aveiro, Registros Paroquiais (1550–1911).",
+      "warmWith": "Pesquisar livros paroquiais de Fornos, Castelo de Paiva, Aveiro (ADAVR / cpv02).",
+      "tags": [
+        "FS:G67C-8JQ",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-890",
+      "ahnentafel": 890,
+      "generation": 10,
+      "branch": "Marques & Pereira",
+      "displayName": "Manoel Joze",
+      "givenName": "Manoel",
+      "surname": "Joze",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "macieira_alcoba",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Octavô materno — Geração 10 (FS PID: GR6Z-7N4). Pai de Antónia Maria de Arede (A-445, 9JC5-L3B, Macieira de Alcoba, Águeda, Aveiro, Portugal); casado com Maria Dominguez de Arede (A-891, GR6Z-XBR). Século XVIII.",
+      "warmWith": "Pesquisar batismo e casamento nos livros paroquiais de Macieira de Alcoba, Águeda, Aveiro (ADAVR).",
+      "tags": [
+        "FS:GR6Z-7N4",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-891",
+      "ahnentafel": 891,
+      "generation": 10,
+      "branch": "Marques & Pereira",
+      "displayName": "Maria Dominguez de Arede",
+      "givenName": "Maria",
+      "surname": "Arede",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "macieira_alcoba",
+      "epistemic": "likely",
+      "researchStatus": "cold",
+      "confidence": "high",
+      "summary": "Octavó materna — Geração 10 (FS PID: GR6Z-XBR). Mãe de Antónia Maria de Arede (A-445, 9JC5-L3B, Macieira de Alcoba, Águeda, Aveiro, Portugal); casada com Manoel Joze (A-890, GR6Z-7N4). Século XVIII.",
+      "warmWith": "Pesquisar batismo e casamento nos livros paroquiais de Macieira de Alcoba, Águeda, Aveiro (ADAVR).",
+      "tags": [
+        "FS:GR6Z-XBR",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-894",
+      "ahnentafel": 894,
+      "generation": 10,
+      "branch": "Marques & Pereira",
+      "displayName": "Francisco Fernandes",
+      "givenName": "Francisco",
+      "surname": "Fernandes",
+      "sex": "M",
+      "isLiving": false,
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Octavô materno — Geração 10 (FS PID: 9JCB-LP5). Pai vinculado a Joanna Fernandez Antunes (A-447, 9JC1-DV8, n. 1761) em São João do Monte, Tondela, Viseu, Portugal; casado com Jozefa Maria (A-895, 9JCB-4J3). ALERTA: datas exibidas no índice do FS são inconsistentes (idade -12 em 1761) — conferir assento paroquial original.",
+      "warmWith": "Conferir o assento de batismo de Joanna Fernandez Antunes (30 mar 1761) e casamento dos pais em São João do Monte, Tondela, Viseu (ADVIS).",
+      "tags": [
+        "FS:9JCB-LP5",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "A-895",
+      "ahnentafel": 895,
+      "generation": 10,
+      "branch": "Marques & Pereira",
+      "displayName": "Jozefa Maria",
+      "givenName": "Jozefa",
+      "surname": "Maria",
+      "sex": "F",
+      "isLiving": false,
+      "birthPlaceId": "sao_joao_monte",
+      "epistemic": "candidate",
+      "researchStatus": "cold",
+      "confidence": "medium",
+      "summary": "Octavó materna — Geração 10 (FS PID: 9JCB-4J3). Mãe vinculada a Joanna Fernandez Antunes (A-447, 9JC1-DV8, n. 1761) em São João do Monte, Tondela, Viseu, Portugal; casada com Francisco Fernandes (A-894, 9JCB-LP5). ALERTA: datas exibidas no índice do FS são inconsistentes (idade -39 em 1761) — conferir assento paroquial original.",
+      "warmWith": "Conferir o assento de batismo de Joanna Fernandez Antunes (30 mar 1761) em São João do Monte, Tondela, Viseu (ADVIS).",
+      "tags": [
+        "FS:9JCB-4J3",
+        "Portugal"
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel_p_1",
+      "fromId": "A-2",
+      "toId": "A-1",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_2",
+      "fromId": "A-3",
+      "toId": "A-1",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_s_3",
+      "fromId": "A-2",
+      "toId": "A-3",
+      "kind": "spouse",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_4",
+      "fromId": "A-4",
+      "toId": "A-2",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_5",
+      "fromId": "A-5",
+      "toId": "A-2",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_s_6",
+      "fromId": "A-4",
+      "toId": "A-5",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_7",
+      "fromId": "A-6",
+      "toId": "A-3",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_8",
+      "fromId": "A-7",
+      "toId": "A-3",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_s_9",
+      "fromId": "A-6",
+      "toId": "A-7",
+      "kind": "spouse",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_10",
+      "fromId": "A-8",
+      "toId": "A-4",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_p_11",
+      "fromId": "A-9",
+      "toId": "A-4",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_s_12",
+      "fromId": "A-8",
+      "toId": "A-9",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_13",
+      "fromId": "A-10",
+      "toId": "A-5",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_14",
+      "fromId": "A-11",
+      "toId": "A-5",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_s_15",
+      "fromId": "A-10",
+      "toId": "A-11",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_16",
+      "fromId": "A-12",
+      "toId": "A-6",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_17",
+      "fromId": "A-13",
+      "toId": "A-6",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_s_18",
+      "fromId": "A-12",
+      "toId": "A-13",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_19",
+      "fromId": "A-14",
+      "toId": "A-7",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_20",
+      "fromId": "A-15",
+      "toId": "A-7",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_s_21",
+      "fromId": "A-14",
+      "toId": "A-15",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_22",
+      "fromId": "A-16",
+      "toId": "A-8",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_23",
+      "fromId": "A-17",
+      "toId": "A-8",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_s_24",
+      "fromId": "A-16",
+      "toId": "A-17",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_25",
+      "fromId": "A-18",
+      "toId": "A-9",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_26",
+      "fromId": "A-19",
+      "toId": "A-9",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_s_27",
+      "fromId": "A-18",
+      "toId": "A-19",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_28",
+      "fromId": "A-20",
+      "toId": "A-10",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_29",
+      "fromId": "A-21",
+      "toId": "A-10",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_s_30",
+      "fromId": "A-20",
+      "toId": "A-21",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_31",
+      "fromId": "A-22",
+      "toId": "A-11",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_32",
+      "fromId": "A-23",
+      "toId": "A-11",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_s_33",
+      "fromId": "A-22",
+      "toId": "A-23",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_34",
+      "fromId": "A-24",
+      "toId": "A-12",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_35",
+      "fromId": "A-25",
+      "toId": "A-12",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_s_36",
+      "fromId": "A-24",
+      "toId": "A-25",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_37",
+      "fromId": "A-26",
+      "toId": "A-13",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_38",
+      "fromId": "A-27",
+      "toId": "A-13",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_s_39",
+      "fromId": "A-26",
+      "toId": "A-27",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_40",
+      "fromId": "A-28",
+      "toId": "A-14",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_41",
+      "fromId": "A-29",
+      "toId": "A-14",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_s_42",
+      "fromId": "A-28",
+      "toId": "A-29",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_43",
+      "fromId": "A-30",
+      "toId": "A-15",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_44",
+      "fromId": "A-31",
+      "toId": "A-15",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_s_45",
+      "fromId": "A-30",
+      "toId": "A-31",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_46",
+      "fromId": "A-48",
+      "toId": "A-24",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_47",
+      "fromId": "A-49",
+      "toId": "A-24",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_s_48",
+      "fromId": "A-48",
+      "toId": "A-49",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_49",
+      "fromId": "A-50",
+      "toId": "A-25",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_p_50",
+      "fromId": "A-51",
+      "toId": "A-25",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_s_51",
+      "fromId": "A-50",
+      "toId": "A-51",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_52",
+      "fromId": "A-55",
+      "toId": "A-27",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_53",
+      "fromId": "A-97",
+      "toId": "A-48",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_p_54",
+      "fromId": "A-98",
+      "toId": "A-49",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_55",
+      "fromId": "A-99",
+      "toId": "A-49",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_s_56",
+      "fromId": "A-98",
+      "toId": "A-99",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_57",
+      "fromId": "A-100",
+      "toId": "A-50",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_p_58",
+      "fromId": "A-101",
+      "toId": "A-50",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_s_59",
+      "fromId": "A-100",
+      "toId": "A-101",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_60",
+      "fromId": "A-102",
+      "toId": "A-51",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_p_61",
+      "fromId": "A-103",
+      "toId": "A-51",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_s_62",
+      "fromId": "A-102",
+      "toId": "A-103",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_63",
+      "fromId": "A-110",
+      "toId": "A-55",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_p_64",
+      "fromId": "A-111",
+      "toId": "A-55",
+      "kind": "biological_parent",
+      "epistemic": "documented"
+    },
+    {
+      "id": "rel_s_65",
+      "fromId": "A-110",
+      "toId": "A-111",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_66",
+      "fromId": "A-194",
+      "toId": "A-97",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_p_67",
+      "fromId": "A-195",
+      "toId": "A-97",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_s_68",
+      "fromId": "A-194",
+      "toId": "A-195",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_69",
+      "fromId": "A-196",
+      "toId": "A-98",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_70",
+      "fromId": "A-197",
+      "toId": "A-98",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_s_71",
+      "fromId": "A-196",
+      "toId": "A-197",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_72",
+      "fromId": "A-198",
+      "toId": "A-99",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_73",
+      "fromId": "A-199",
+      "toId": "A-99",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_s_74",
+      "fromId": "A-198",
+      "toId": "A-199",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_75",
+      "fromId": "A-200",
+      "toId": "A-100",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_76",
+      "fromId": "A-201",
+      "toId": "A-100",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_s_77",
+      "fromId": "A-200",
+      "toId": "A-201",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_78",
+      "fromId": "A-202",
+      "toId": "A-101",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_79",
+      "fromId": "A-203",
+      "toId": "A-101",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_s_80",
+      "fromId": "A-202",
+      "toId": "A-203",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_81",
+      "fromId": "A-204",
+      "toId": "A-102",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_82",
+      "fromId": "A-205",
+      "toId": "A-102",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_s_83",
+      "fromId": "A-204",
+      "toId": "A-205",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_84",
+      "fromId": "A-220",
+      "toId": "A-110",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_85",
+      "fromId": "A-221",
+      "toId": "A-110",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_s_86",
+      "fromId": "A-220",
+      "toId": "A-221",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_87",
+      "fromId": "A-222",
+      "toId": "A-111",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_p_88",
+      "fromId": "A-223",
+      "toId": "A-111",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_s_89",
+      "fromId": "A-222",
+      "toId": "A-223",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_90",
+      "fromId": "A-388",
+      "toId": "A-194",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_p_91",
+      "fromId": "A-389",
+      "toId": "A-194",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_s_92",
+      "fromId": "A-388",
+      "toId": "A-389",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_93",
+      "fromId": "A-390",
+      "toId": "A-195",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_94",
+      "fromId": "A-391",
+      "toId": "A-195",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_s_95",
+      "fromId": "A-390",
+      "toId": "A-391",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_96",
+      "fromId": "A-442",
+      "toId": "A-221",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_97",
+      "fromId": "A-443",
+      "toId": "A-221",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_s_98",
+      "fromId": "A-442",
+      "toId": "A-443",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_99",
+      "fromId": "A-444",
+      "toId": "A-222",
+      "kind": "biological_parent",
+      "epistemic": "disputed"
+    },
+    {
+      "id": "rel_p_100",
+      "fromId": "A-445",
+      "toId": "A-222",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_s_101",
+      "fromId": "A-444",
+      "toId": "A-445",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_102",
+      "fromId": "A-446",
+      "toId": "A-223",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_103",
+      "fromId": "A-447",
+      "toId": "A-223",
+      "kind": "biological_parent",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "rel_s_104",
+      "fromId": "A-446",
+      "toId": "A-447",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_105",
+      "fromId": "A-776",
+      "toId": "A-388",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_106",
+      "fromId": "A-777",
+      "toId": "A-388",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_s_107",
+      "fromId": "A-776",
+      "toId": "A-777",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_108",
+      "fromId": "A-778",
+      "toId": "A-389",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_109",
+      "fromId": "A-779",
+      "toId": "A-389",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_s_110",
+      "fromId": "A-778",
+      "toId": "A-779",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_111",
+      "fromId": "A-890",
+      "toId": "A-445",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_112",
+      "fromId": "A-891",
+      "toId": "A-445",
+      "kind": "biological_parent",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_s_113",
+      "fromId": "A-890",
+      "toId": "A-891",
+      "kind": "spouse",
+      "epistemic": "likely"
+    },
+    {
+      "id": "rel_p_114",
+      "fromId": "A-894",
+      "toId": "A-447",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_p_115",
+      "fromId": "A-895",
+      "toId": "A-447",
+      "kind": "biological_parent",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "rel_s_116",
+      "fromId": "A-894",
+      "toId": "A-895",
+      "kind": "spouse",
+      "epistemic": "likely"
+    }
+  ],
+  "events": [
+    {
+      "id": "ev_1",
+      "personIds": [
+        "A-4"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "30 Nov 1933",
+        "qualifier": "exact",
+        "earliestYear": 1933,
+        "latestYear": 1933,
+        "sortYear": 1933,
+        "month": 11,
+        "day": 30
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_sp_rc_1953",
+        "src_sp_rc_1982"
+      ]
+    },
+    {
+      "id": "ev_2",
+      "personIds": [
+        "A-4"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "18 May 1982",
+        "qualifier": "exact",
+        "earliestYear": 1982,
+        "latestYear": 1982,
+        "sortYear": 1982,
+        "month": 5,
+        "day": 18
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_sp_rc_1953",
+        "src_sp_rc_1982"
+      ]
+    },
+    {
+      "id": "ev_3",
+      "personIds": [
+        "A-5"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "1938",
+        "qualifier": "exact",
+        "earliestYear": 1938,
+        "latestYear": 1938,
+        "sortYear": 1938
+      },
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "ev_4",
+      "personIds": [
+        "A-5"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "2014",
+        "qualifier": "exact",
+        "earliestYear": 2014,
+        "latestYear": 2014,
+        "sortYear": 2014
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "ev_5",
+      "personIds": [
+        "A-6"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "1932/1933",
+        "qualifier": "between",
+        "earliestYear": 1932,
+        "latestYear": 1932,
+        "sortYear": 1932
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_6",
+      "personIds": [
+        "A-6"
+      ],
+      "kind": "death",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_7",
+      "personIds": [
+        "A-8"
+      ],
+      "kind": "birth",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_sp_rc_1953",
+        "src_sp_rc_1982"
+      ]
+    },
+    {
+      "id": "ev_8",
+      "personIds": [
+        "A-8"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "BEF 18 May 1982",
+        "qualifier": "before",
+        "earliestYear": 1982,
+        "latestYear": 1982,
+        "sortYear": 1982
+      },
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_sp_rc_1953",
+        "src_sp_rc_1982"
+      ]
+    },
+    {
+      "id": "ev_9",
+      "personIds": [
+        "A-9"
+      ],
+      "kind": "birth",
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "ev_10",
+      "personIds": [
+        "A-9"
+      ],
+      "kind": "death",
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "ev_11",
+      "personIds": [
+        "A-10"
+      ],
+      "kind": "birth",
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "candidate",
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "ev_12",
+      "personIds": [
+        "A-11"
+      ],
+      "kind": "birth",
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "ev_13",
+      "personIds": [
+        "A-12"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "23 Nov 1910",
+        "qualifier": "exact",
+        "earliestYear": 1910,
+        "latestYear": 1910,
+        "sortYear": 1910,
+        "month": 11,
+        "day": 23
+      },
+      "placeId": "gaia_porto",
+      "placeLabel": "Santa Marinha, Vila Nova de Gaia, Porto, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_14",
+      "personIds": [
+        "A-12"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "19 Jul 1988",
+        "qualifier": "exact",
+        "earliestYear": 1988,
+        "latestYear": 1988,
+        "sortYear": 1988,
+        "month": 7,
+        "day": 19
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_15",
+      "personIds": [
+        "A-13"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "16 Dec 1914",
+        "qualifier": "exact",
+        "earliestYear": 1914,
+        "latestYear": 1914,
+        "sortYear": 1914,
+        "month": 12,
+        "day": 16
+      },
+      "placeId": "baracal_guarda",
+      "placeLabel": "Baraçal, Celorico da Beira, Guarda, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_16",
+      "personIds": [
+        "A-13"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "25 Jul 1995",
+        "qualifier": "exact",
+        "earliestYear": 1995,
+        "latestYear": 1995,
+        "sortYear": 1995,
+        "month": 7,
+        "day": 25
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_17",
+      "personIds": [
+        "A-14"
+      ],
+      "kind": "birth",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_18",
+      "personIds": [
+        "A-14"
+      ],
+      "kind": "death",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_19",
+      "personIds": [
+        "A-15"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "1915",
+        "qualifier": "exact",
+        "earliestYear": 1915,
+        "latestYear": 1915,
+        "sortYear": 1915
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_20",
+      "personIds": [
+        "A-15"
+      ],
+      "kind": "death",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_21",
+      "personIds": [
+        "A-16"
+      ],
+      "kind": "birth",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_22",
+      "personIds": [
+        "A-17"
+      ],
+      "kind": "birth",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_23",
+      "personIds": [
+        "A-18"
+      ],
+      "kind": "birth",
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_24",
+      "personIds": [
+        "A-19"
+      ],
+      "kind": "birth",
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_25",
+      "personIds": [
+        "A-20"
+      ],
+      "kind": "birth",
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_26",
+      "personIds": [
+        "A-21"
+      ],
+      "kind": "birth",
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_27",
+      "personIds": [
+        "A-22"
+      ],
+      "kind": "birth",
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_28",
+      "personIds": [
+        "A-23"
+      ],
+      "kind": "birth",
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_29",
+      "personIds": [
+        "A-24"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "20 May 1884",
+        "qualifier": "exact",
+        "earliestYear": 1884,
+        "latestYear": 1884,
+        "sortYear": 1884,
+        "month": 5,
+        "day": 20
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_itapeva_leis",
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_30",
+      "personIds": [
+        "A-24"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "11 May 1958",
+        "qualifier": "exact",
+        "earliestYear": 1958,
+        "latestYear": 1958,
+        "sortYear": 1958,
+        "month": 5,
+        "day": 11
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_itapeva_leis",
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_31",
+      "personIds": [
+        "A-25"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "3 Aug 1884",
+        "qualifier": "exact",
+        "earliestYear": 1884,
+        "latestYear": 1884,
+        "sortYear": 1884,
+        "month": 8,
+        "day": 3
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_32",
+      "personIds": [
+        "A-25"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "6 Sep 1974",
+        "qualifier": "exact",
+        "earliestYear": 1974,
+        "latestYear": 1974,
+        "sortYear": 1974,
+        "month": 9,
+        "day": 6
+      },
+      "placeId": "sjm_aveiro",
+      "placeLabel": "São João da Madeira, Aveiro, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_33",
+      "personIds": [
+        "A-26"
+      ],
+      "kind": "birth",
+      "placeId": "baracal_guarda",
+      "placeLabel": "Baraçal, Celorico da Beira, Guarda, Portugal",
+      "epistemic": "likely",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_34",
+      "personIds": [
+        "A-26"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "1914–1916",
+        "qualifier": "between",
+        "earliestYear": 1915,
+        "latestYear": 1915,
+        "sortYear": 1915
+      },
+      "placeId": "baracal_guarda",
+      "placeLabel": "Baraçal, Celorico da Beira, Guarda, Portugal",
+      "epistemic": "likely",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_35",
+      "personIds": [
+        "A-27"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "7 Nov 1893",
+        "qualifier": "exact",
+        "earliestYear": 1893,
+        "latestYear": 1893,
+        "sortYear": 1893,
+        "month": 11,
+        "day": 7
+      },
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_36",
+      "personIds": [
+        "A-27"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "1973–1982",
+        "qualifier": "between",
+        "earliestYear": 1977,
+        "latestYear": 1977,
+        "sortYear": 1977
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_37",
+      "personIds": [
+        "A-28"
+      ],
+      "kind": "birth",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "likely",
+      "sourceIds": [
+        "src_itapeva_leis"
+      ]
+    },
+    {
+      "id": "ev_38",
+      "personIds": [
+        "A-29"
+      ],
+      "kind": "birth",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_39",
+      "personIds": [
+        "A-30"
+      ],
+      "kind": "birth",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "candidate",
+      "sourceIds": [
+        "src_itapeva_leis"
+      ]
+    },
+    {
+      "id": "ev_40",
+      "personIds": [
+        "A-31"
+      ],
+      "kind": "birth",
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_41",
+      "personIds": [
+        "A-48"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "6 Jul 1844",
+        "qualifier": "exact",
+        "earliestYear": 1844,
+        "latestYear": 1844,
+        "sortYear": 1844,
+        "month": 7,
+        "day": 6
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_adavr_fornos_bat",
+        "src_adavr_fornos_ob",
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_42",
+      "personIds": [
+        "A-48"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "18 Mar 1910",
+        "qualifier": "exact",
+        "earliestYear": 1910,
+        "latestYear": 1910,
+        "sortYear": 1910,
+        "month": 3,
+        "day": 18
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_adavr_fornos_bat",
+        "src_adavr_fornos_ob",
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_43",
+      "personIds": [
+        "A-49"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "4 Apr 1854",
+        "qualifier": "exact",
+        "earliestYear": 1854,
+        "latestYear": 1854,
+        "sortYear": 1854,
+        "month": 4,
+        "day": 4
+      },
+      "placeId": "sobrado_cpv",
+      "placeLabel": "Sobrado, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_44",
+      "personIds": [
+        "A-49"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "1937",
+        "qualifier": "exact",
+        "earliestYear": 1937,
+        "latestYear": 1937,
+        "sortYear": 1937
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_45",
+      "personIds": [
+        "A-50"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "29 Dec 1851",
+        "qualifier": "exact",
+        "earliestYear": 1851,
+        "latestYear": 1851,
+        "sortYear": 1851,
+        "month": 12,
+        "day": 29
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_46",
+      "personIds": [
+        "A-51"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "28 Sep 1844",
+        "qualifier": "exact",
+        "earliestYear": 1844,
+        "latestYear": 1844,
+        "sortYear": 1844,
+        "month": 9,
+        "day": 28
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_47",
+      "personIds": [
+        "A-55"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "24 Jan 1845",
+        "qualifier": "exact",
+        "earliestYear": 1845,
+        "latestYear": 1845,
+        "sortYear": 1845,
+        "month": 1,
+        "day": 24
+      },
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_48",
+      "personIds": [
+        "A-97"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "1804",
+        "qualifier": "exact",
+        "earliestYear": 1804,
+        "latestYear": 1804,
+        "sortYear": 1804
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_adavr_fornos_bat",
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_49",
+      "personIds": [
+        "A-97"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "1866",
+        "qualifier": "exact",
+        "earliestYear": 1866,
+        "latestYear": 1866,
+        "sortYear": 1866
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_adavr_fornos_bat",
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_50",
+      "personIds": [
+        "A-98"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "ABT 1798",
+        "qualifier": "about",
+        "earliestYear": 1796,
+        "latestYear": 1800,
+        "sortYear": 1798
+      },
+      "placeId": "sobrado_cpv",
+      "placeLabel": "Sobrado, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_51",
+      "personIds": [
+        "A-98"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "1890",
+        "qualifier": "exact",
+        "earliestYear": 1890,
+        "latestYear": 1890,
+        "sortYear": 1890
+      },
+      "placeId": "sobrado_cpv",
+      "placeLabel": "Sobrado, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_52",
+      "personIds": [
+        "A-99"
+      ],
+      "kind": "birth",
+      "placeId": "sardoura_cpv",
+      "placeLabel": "Santa Maria de Sardoura, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_53",
+      "personIds": [
+        "A-100"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_54",
+      "personIds": [
+        "A-101"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_55",
+      "personIds": [
+        "A-102"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported"
+    },
+    {
+      "id": "ev_56",
+      "personIds": [
+        "A-103"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_57",
+      "personIds": [
+        "A-110"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "1807",
+        "qualifier": "exact",
+        "earliestYear": 1807,
+        "latestYear": 1807,
+        "sortYear": 1807
+      },
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_58",
+      "personIds": [
+        "A-111"
+      ],
+      "kind": "birth",
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_59",
+      "personIds": [
+        "A-194"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "11 Nov 1774",
+        "qualifier": "exact",
+        "earliestYear": 1774,
+        "latestYear": 1774,
+        "sortYear": 1774,
+        "month": 11,
+        "day": 11
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_60",
+      "personIds": [
+        "A-195"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_61",
+      "personIds": [
+        "A-196"
+      ],
+      "kind": "birth",
+      "placeId": "sobrado_cpv",
+      "placeLabel": "Sobrado, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_62",
+      "personIds": [
+        "A-197"
+      ],
+      "kind": "birth",
+      "placeId": "sobrado_cpv",
+      "placeLabel": "Sobrado, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_63",
+      "personIds": [
+        "A-197"
+      ],
+      "kind": "death",
+      "placeId": "sobrado_cpv",
+      "placeLabel": "Sobrado, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_64",
+      "personIds": [
+        "A-198"
+      ],
+      "kind": "birth",
+      "placeId": "sardoura_cpv",
+      "placeLabel": "Santa Maria de Sardoura, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_65",
+      "personIds": [
+        "A-199"
+      ],
+      "kind": "birth",
+      "placeId": "sardoura_cpv",
+      "placeLabel": "Santa Maria de Sardoura, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_66",
+      "personIds": [
+        "A-200"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_67",
+      "personIds": [
+        "A-201"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_68",
+      "personIds": [
+        "A-202"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_69",
+      "personIds": [
+        "A-203"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_70",
+      "personIds": [
+        "A-204"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_71",
+      "personIds": [
+        "A-205"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_72",
+      "personIds": [
+        "A-220"
+      ],
+      "kind": "birth",
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "likely",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_73",
+      "personIds": [
+        "A-221"
+      ],
+      "kind": "birth",
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_74",
+      "personIds": [
+        "A-222"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "12 Feb 1826",
+        "qualifier": "exact",
+        "earliestYear": 1826,
+        "latestYear": 1826,
+        "sortYear": 1826,
+        "month": 2,
+        "day": 12
+      },
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_75",
+      "personIds": [
+        "A-223"
+      ],
+      "kind": "birth",
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_76",
+      "personIds": [
+        "A-388"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_77",
+      "personIds": [
+        "A-389"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_78",
+      "personIds": [
+        "A-390"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_79",
+      "personIds": [
+        "A-391"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_80",
+      "personIds": [
+        "A-442"
+      ],
+      "kind": "birth",
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_81",
+      "personIds": [
+        "A-443"
+      ],
+      "kind": "birth",
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_82",
+      "personIds": [
+        "A-444"
+      ],
+      "kind": "birth",
+      "placeId": "macieira_alcoba",
+      "placeLabel": "Macieira de Alcoba, Águeda, Aveiro, Portugal",
+      "epistemic": "disputed"
+    },
+    {
+      "id": "ev_83",
+      "personIds": [
+        "A-445"
+      ],
+      "kind": "birth",
+      "placeId": "macieira_alcoba",
+      "placeLabel": "Macieira de Alcoba, Águeda, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_84",
+      "personIds": [
+        "A-445"
+      ],
+      "kind": "death",
+      "date": {
+        "raw": "19 Aug 1818",
+        "qualifier": "exact",
+        "earliestYear": 1818,
+        "latestYear": 1818,
+        "sortYear": 1818,
+        "month": 8,
+        "day": 19
+      },
+      "placeId": "macieira_alcoba",
+      "placeLabel": "Macieira de Alcoba, Águeda, Aveiro, Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_85",
+      "personIds": [
+        "A-446"
+      ],
+      "kind": "birth",
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_86",
+      "personIds": [
+        "A-447"
+      ],
+      "kind": "birth",
+      "date": {
+        "raw": "30 Mar 1761",
+        "qualifier": "exact",
+        "earliestYear": 1761,
+        "latestYear": 1761,
+        "sortYear": 1761,
+        "month": 3,
+        "day": 30
+      },
+      "placeId": "portugal_general",
+      "placeLabel": "Portugal",
+      "epistemic": "strongly_supported",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_87",
+      "personIds": [
+        "A-776"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_88",
+      "personIds": [
+        "A-777"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_89",
+      "personIds": [
+        "A-778"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_90",
+      "personIds": [
+        "A-779"
+      ],
+      "kind": "birth",
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_91",
+      "personIds": [
+        "A-890"
+      ],
+      "kind": "birth",
+      "placeId": "macieira_alcoba",
+      "placeLabel": "Macieira de Alcoba, Águeda, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_92",
+      "personIds": [
+        "A-891"
+      ],
+      "kind": "birth",
+      "placeId": "macieira_alcoba",
+      "placeLabel": "Macieira de Alcoba, Águeda, Aveiro, Portugal",
+      "epistemic": "likely"
+    },
+    {
+      "id": "ev_93",
+      "personIds": [
+        "A-894"
+      ],
+      "kind": "birth",
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_94",
+      "personIds": [
+        "A-895"
+      ],
+      "kind": "birth",
+      "placeId": "sao_joao_monte",
+      "placeLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "epistemic": "candidate"
+    },
+    {
+      "id": "ev_95",
+      "personIds": [
+        "A-4",
+        "A-5"
+      ],
+      "kind": "marriage",
+      "date": {
+        "raw": "28 Mar 1953",
+        "qualifier": "exact",
+        "earliestYear": 1953,
+        "latestYear": 1953,
+        "sortYear": 1953,
+        "month": 3,
+        "day": 28
+      },
+      "placeId": "itabera_sp",
+      "placeLabel": "Itaberá, São Paulo, Brasil",
+      "description": "Casamento civil registrado em Itaberá, SP (certidão nº 1275).",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_sp_rc_1953"
+      ]
+    },
+    {
+      "id": "ev_96",
+      "personIds": [
+        "A-24",
+        "A-25"
+      ],
+      "kind": "marriage",
+      "date": {
+        "raw": "6 Nov 1909",
+        "qualifier": "exact",
+        "earliestYear": 1909,
+        "latestYear": 1909,
+        "sortYear": 1909,
+        "month": 11,
+        "day": 6
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "description": "Casamento em Fornos, Castelo de Paiva, Aveiro. Evaristo atuava como agulheiro ferroviário em Mafamude.",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_97",
+      "personIds": [
+        "A-12"
+      ],
+      "kind": "migration",
+      "date": {
+        "raw": "1920",
+        "qualifier": "exact",
+        "earliestYear": 1920,
+        "latestYear": 1920,
+        "sortYear": 1920
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "description": "Imigração de Portugal (Vila Nova de Gaia, Porto) para São Paulo, fixando-se em Faxina (atual Itapeva).",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_98",
+      "personIds": [
+        "A-12",
+        "A-13"
+      ],
+      "kind": "marriage",
+      "date": {
+        "raw": "31 Jan 1931",
+        "qualifier": "exact",
+        "earliestYear": 1931,
+        "latestYear": 1931,
+        "sortYear": 1931,
+        "month": 1,
+        "day": 31
+      },
+      "placeId": "itapeva_sp",
+      "placeLabel": "Itapeva, São Paulo, Brasil",
+      "description": "Casamento em Faxina (Itapeva), SP, unindo as famílias portuguesas de Castelo de Paiva/Gaia e Baraçal/Tondela.",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "ev_99",
+      "personIds": [
+        "A-48",
+        "A-49"
+      ],
+      "kind": "marriage",
+      "date": {
+        "raw": "10 Feb 1877",
+        "qualifier": "exact",
+        "earliestYear": 1877,
+        "latestYear": 1877,
+        "sortYear": 1877,
+        "month": 2,
+        "day": 10
+      },
+      "placeId": "fornos_cpv",
+      "placeLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "description": "Casamento em Fornos, Castelo de Paiva (5 filhos registrados).",
+      "epistemic": "documented",
+      "sourceIds": [
+        "src_adavr_fornos_bat"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "itapeva_sp",
+      "canonicalName": "Itapeva, São Paulo, Brasil",
+      "historicalNames": [
+        "Faxina",
+        "Nossa Senhora de Sant’Anna de Faxina"
+      ],
+      "locality": "Itapeva",
+      "region": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.9822,
+      "lng": -48.8756,
+      "precision": "city",
+      "uncertaintyRadiusKm": 12
+    },
+    {
+      "id": "itabera_sp",
+      "canonicalName": "Itaberá, São Paulo, Brasil",
+      "locality": "Itaberá",
+      "region": "São Paulo",
+      "country": "Brazil",
+      "lat": -23.8617,
+      "lng": -49.1372,
+      "precision": "city",
+      "uncertaintyRadiusKm": 12
+    },
+    {
+      "id": "fornos_cpv",
+      "canonicalName": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "locality": "Fornos",
+      "county": "Castelo de Paiva",
+      "region": "Aveiro",
+      "country": "Portugal",
+      "lat": 41.0369,
+      "lng": -8.2889,
+      "precision": "city",
+      "uncertaintyRadiusKm": 5
+    },
+    {
+      "id": "sobrado_cpv",
+      "canonicalName": "Sobrado, Castelo de Paiva, Aveiro, Portugal",
+      "locality": "Sobrado",
+      "county": "Castelo de Paiva",
+      "region": "Aveiro",
+      "country": "Portugal",
+      "lat": 41.0442,
+      "lng": -8.2719,
+      "precision": "city",
+      "uncertaintyRadiusKm": 5
+    },
+    {
+      "id": "sardoura_cpv",
+      "canonicalName": "Santa Maria de Sardoura, Castelo de Paiva, Aveiro, Portugal",
+      "locality": "Santa Maria de Sardoura",
+      "county": "Castelo de Paiva",
+      "region": "Aveiro",
+      "country": "Portugal",
+      "lat": 41.0575,
+      "lng": -8.3161,
+      "precision": "city",
+      "uncertaintyRadiusKm": 5
+    },
+    {
+      "id": "gaia_porto",
+      "canonicalName": "Santa Marinha, Vila Nova de Gaia, Porto, Portugal",
+      "historicalNames": [
+        "Mafamude"
+      ],
+      "locality": "Vila Nova de Gaia",
+      "county": "Vila Nova de Gaia",
+      "region": "Porto",
+      "country": "Portugal",
+      "lat": 41.1336,
+      "lng": -8.6174,
+      "precision": "city",
+      "uncertaintyRadiusKm": 6
+    },
+    {
+      "id": "sjm_aveiro",
+      "canonicalName": "São João da Madeira, Aveiro, Portugal",
+      "locality": "São João da Madeira",
+      "region": "Aveiro",
+      "country": "Portugal",
+      "lat": 40.9006,
+      "lng": -8.4907,
+      "precision": "city",
+      "uncertaintyRadiusKm": 6
+    },
+    {
+      "id": "baracal_guarda",
+      "canonicalName": "Baraçal, Celorico da Beira, Guarda, Portugal",
+      "locality": "Baraçal",
+      "county": "Celorico da Beira",
+      "region": "Guarda",
+      "country": "Portugal",
+      "lat": 40.6694,
+      "lng": -7.4167,
+      "precision": "city",
+      "uncertaintyRadiusKm": 5
+    },
+    {
+      "id": "sao_joao_monte",
+      "canonicalName": "São João do Monte, Tondela, Viseu, Portugal",
+      "locality": "São João do Monte",
+      "county": "Tondela",
+      "region": "Viseu",
+      "country": "Portugal",
+      "lat": 40.5761,
+      "lng": -8.2106,
+      "precision": "city",
+      "uncertaintyRadiusKm": 6
+    },
+    {
+      "id": "macieira_alcoba",
+      "canonicalName": "Macieira de Alcoba, Águeda, Aveiro, Portugal",
+      "locality": "Macieira de Alcoba",
+      "county": "Águeda",
+      "region": "Aveiro",
+      "country": "Portugal",
+      "lat": 40.6167,
+      "lng": -8.2833,
+      "precision": "city",
+      "uncertaintyRadiusKm": 5
+    },
+    {
+      "id": "portugal_general",
+      "canonicalName": "Portugal",
+      "country": "Portugal",
+      "lat": 40.75,
+      "lng": -8.25,
+      "precision": "country",
+      "uncertaintyRadiusKm": 90
+    }
+  ],
+  "sources": [
+    {
+      "id": "src_sp_rc_1953",
+      "title": "Registro Civil de São Paulo — Casamento de Sebastião de Paula e Maria dos Santos Alfredo (1953)",
+      "tier": "direct",
+      "archive": "FamilySearch / Cartório de Itaberá, SP",
+      "citation": "Certidão nº 1275, Itaberá, SP, 28 mar 1953. FamilySearch ARK: ark:/61903/1:1:6X84-G854",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6X84-G854",
+      "date": "1953-03-28",
+      "personIds": [
+        "A-4",
+        "A-5",
+        "A-8",
+        "A-9",
+        "A-10",
+        "A-11"
+      ]
+    },
+    {
+      "id": "src_sp_rc_1982",
+      "title": "Registro Civil de São Paulo — Óbito de Sebastião de Paula (1982)",
+      "tier": "direct",
+      "archive": "FamilySearch / Cartório de Itapeva, SP",
+      "citation": "Itapeva, SP, 18 mai 1982 (48 anos, aposentado). FamilySearch ARK: ark:/61903/1:1:6Y67-6D4P",
+      "url": "https://www.familysearch.org/ark:/61903/1:1:6Y67-6D4P",
+      "date": "1982-05-18",
+      "personIds": [
+        "A-4",
+        "A-8"
+      ]
+    },
+    {
+      "id": "src_adavr_fornos_bat",
+      "title": "ADAVR — Livro de Batismos de Fornos (1837–1859)",
+      "tier": "direct",
+      "archive": "Arquivo Distrital de Aveiro / Digitarq",
+      "citation": "Freguesia de Fornos (cpv02), Castelo de Paiva, Aveiro. Alvo: 6 jul 1844 (Luíz da Silva Gouveia).",
+      "url": "https://digitarq.arquivos.pt/fileViewer/3d33100d38e948519b42347549c5bbb2?isRepresentation=false",
+      "date": "1844-07-06",
+      "personIds": [
+        "A-48",
+        "A-97"
+      ]
+    },
+    {
+      "id": "src_adavr_fornos_ob",
+      "title": "ADAVR — Livro de Óbitos de Fornos (1907–1911)",
+      "tier": "direct",
+      "archive": "Arquivo Distrital de Aveiro / Digitarq",
+      "citation": "Freguesia de Fornos (cpv02), Castelo de Paiva, Aveiro. Alvo: 18 mar 1910 (Luíz da Silva Gouveia).",
+      "url": "https://digitarq.arquivos.pt/fileViewer/f8bdaa6f11384da3b3dc2e0d5cd67767?isRepresentation=false",
+      "date": "1910-03-18",
+      "personIds": [
+        "A-48"
+      ]
+    },
+    {
+      "id": "src_itapeva_leis",
+      "title": "Legislação Municipal de Itapeva — Ruas e Bairros Históricos",
+      "tier": "secondary",
+      "archive": "Câmara Municipal de Itapeva, SP",
+      "citation": "Lei 10/1975 e Projeto de Lei 26/2002 (Rua Miguel da Silva Gouvêa); Leis 1.936/2003, 2.070/2003 e 2.702/2007 (Bairro dos Nicácios); Projeto de Lei 84/2024 (Pinheiro Rosa).",
+      "personIds": [
+        "A-24",
+        "A-28",
+        "A-30"
+      ]
+    },
+    {
+      "id": "src_fs_tree",
+      "title": "FamilySearch Árvore Familiar — Perfis e Retratos Verificados",
+      "tier": "secondary",
+      "archive": "FamilySearch",
+      "citation": "Árvore de referência G852-VY4 (nós públicos e capturas verificadas de gerações 1–10).",
+      "personIds": [
+        "A-12",
+        "A-13",
+        "A-24",
+        "A-25",
+        "A-26",
+        "A-27",
+        "A-48",
+        "A-49",
+        "A-50",
+        "A-51",
+        "A-55",
+        "A-97",
+        "A-98",
+        "A-99",
+        "A-100",
+        "A-101",
+        "A-110",
+        "A-111",
+        "A-194",
+        "A-195",
+        "A-220",
+        "A-221",
+        "A-222",
+        "A-223",
+        "A-388",
+        "A-389",
+        "A-445",
+        "A-447"
+      ]
+    }
+  ],
+  "media": [
+    {
+      "id": "m_1",
+      "category": "vital-record",
+      "src": "media/A110-joao-goncalves-da-costa.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Registro histórico de João Gonçalves da Costa (n. 1807), São João do Monte",
+      "mentions": [
+        "A-110"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "sao_joao_monte"
+    },
+    {
+      "id": "m_2",
+      "category": "vital-record",
+      "src": "media/A111-maria-pereira.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Registro histórico de Maria Pereira, São João do Monte",
+      "mentions": [
+        "A-111"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "sao_joao_monte"
+    },
+    {
+      "id": "m_3",
+      "category": "portrait",
+      "src": "media/A13-celeste-marques.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Retrato de Celeste Marques (1914–1995), nascida em Baraçal, Portugal",
+      "mentions": [
+        "A-13"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "baracal_guarda"
+    },
+    {
+      "id": "m_4",
+      "category": "vital-record",
+      "src": "media/A222-manoel-goncalves.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Registro histórico de Manoel Gonçalves (n. 1826), São João do Monte",
+      "mentions": [
+        "A-222"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "sao_joao_monte"
+    },
+    {
+      "id": "m_5",
+      "category": "portrait",
+      "src": "media/A24-evaristo-da-silva-gouvea.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Retrato de Evaristo da Silva Gouvea (1884–1958), Fornos / Itapeva",
+      "mentions": [
+        "A-24"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "fornos_cpv"
+    },
+    {
+      "id": "m_6",
+      "category": "portrait",
+      "src": "media/A25-arminda-joaquina-nunes.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Retrato de Arminda Joaquina Nunes (1884–1974), Fornos / São João da Madeira",
+      "mentions": [
+        "A-25"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "fornos_cpv"
+    },
+    {
+      "id": "m_7",
+      "category": "portrait",
+      "src": "media/A27-alzira-de-jesus-pereira.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Retrato de Alzira de Jesus Pereira (1893–1973/82), Tondela / Itapeva",
+      "mentions": [
+        "A-27"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "sao_joao_monte"
+    },
+    {
+      "id": "m_8",
+      "category": "vital-record",
+      "src": "media/A48-luiz-da-silva-gouveia.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Registro histórico de Luíz da Silva Gouveia (1844–1910), Fornos",
+      "mentions": [
+        "A-48"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "fornos_cpv"
+    },
+    {
+      "id": "m_9",
+      "category": "vital-record",
+      "src": "media/A49-teresa-de-sousa.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Registro histórico de Teresa de Sousa (1854–1937), Sobrado / Fornos",
+      "mentions": [
+        "A-49"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "sobrado_cpv"
+    },
+    {
+      "id": "m_10",
+      "category": "vital-record",
+      "src": "media/A50-manoel-de-sa-e-silva.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Registro histórico de Manoel de Sá e Silva (n. 1851), Fornos",
+      "mentions": [
+        "A-50"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "fornos_cpv"
+    },
+    {
+      "id": "m_11",
+      "category": "vital-record",
+      "src": "media/A55-maria-de-jesus-pereira.jpg",
+      "mimeType": "image/jpeg",
+      "caption": "Registro histórico de Maria de Jesus Pereira (n. 1845), São João do Monte",
+      "mentions": [
+        "A-55"
+      ],
+      "sourceId": "src_fs_tree",
+      "placeId": "sao_joao_monte"
+    }
+  ],
+  "stories": [
+    {
+      "id": "st_travessia_gouveia",
+      "title": "Dos Caminhos de Ferro de Gaia ao Interior Paulista",
+      "subtitle": "A travessia de Evaristo da Silva Gouvea e José da Silva Gouvea",
+      "era": "1884–1958",
+      "region": "Castelo de Paiva & Porto → Itapeva, SP",
+      "tag": "migration",
+      "personIds": [
+        "A-24",
+        "A-25",
+        "A-12",
+        "A-48",
+        "A-49"
+      ],
+      "placeIds": [
+        "fornos_cpv",
+        "gaia_porto",
+        "sjm_aveiro",
+        "itapeva_sp"
+      ],
+      "summary": "Como um agulheiro ferroviário de Fornos e Mafamude abriu o caminho entre o norte de Portugal e o sudoeste de São Paulo.",
+      "body": "Nascido em Fornos, Castelo de Paiva, em 20 de maio de 1884, Evaristo da Silva Gouvea (A-24) trabalhou como agulheiro dos caminhos de ferro em Mafamude (Vila Nova de Gaia) quando se casou com Arminda Joaquina Nunes (A-25) em 6 de novembro de 1909.\n\nNo ano seguinte nasceu José da Silva Gouvea (A-12) em Santa Marinha, Vila Nova de Gaia. Em 1920, o ramo emigrou para o estado de São Paulo, fixando-se na antiga Faxina (atual Itapeva), onde Evaristo faleceu em 1958. Já Arminda permaneceu em Portugal e viveu até os 90 anos, falecendo em 1974 em São João da Madeira.\n\nA memória local da família em Itapeva também aparece na Lei Municipal 10/1975 e no Projeto de Lei 26/2002, que homenageiam Miguel da Silva Gouvêa (n. 1916) na denominação da Rua Miguel da Silva Gouvêa.",
+      "citations": [
+        "src_adavr_fornos_bat",
+        "src_itapeva_leis",
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "st_celeste_baracal",
+      "title": "De Baraçal e São João do Monte a Faxina",
+      "subtitle": "O encontro de duas linhagens da Beira em Itapeva (1931)",
+      "era": "1845–1995",
+      "region": "Guarda & Viseu → Itapeva, SP",
+      "tag": "migration",
+      "personIds": [
+        "A-13",
+        "A-26",
+        "A-27",
+        "A-55",
+        "A-12"
+      ],
+      "placeIds": [
+        "baracal_guarda",
+        "sao_joao_monte",
+        "itapeva_sp"
+      ],
+      "summary": "Alzira de Jesus Pereira (Tondela) e sua filha Celeste Marques (Celorico da Beira) cruzaram o Atlântico para refazer a vida em São Paulo.",
+      "body": "Celeste Marques (A-13) nasceu em 16 de dezembro de 1914 em Baraçal, Celorico da Beira, na Guarda, filha de José Marques (A-26) e Alzira de Jesus Pereira (A-27, nascida em São João do Monte, Tondela, em 1893).\n\nApós a morte precoce de José Marques (entre 1914 e 1916), Alzira e Celeste emigraram para o Brasil. Em 31 de janeiro de 1931, em Faxina (atual Itapeva, SP), Celeste casou-se com José da Silva Gouvea (A-12), reunindo em solo paulista três distritos portugueses: Aveiro, Porto, Guarda e Viseu.",
+      "citations": [
+        "src_fs_tree"
+      ]
+    },
+    {
+      "id": "st_bairro_nicacios",
+      "title": "Raízes em Itapeva: Bairro dos Nicácios e os Paula",
+      "subtitle": "Toponímia local e registros civis do sudoeste paulista",
+      "era": "1900–1982",
+      "region": "Itapeva & Itaberá, São Paulo",
+      "tag": "namesake",
+      "personIds": [
+        "A-4",
+        "A-5",
+        "A-8",
+        "A-28",
+        "A-29",
+        "A-30"
+      ],
+      "placeIds": [
+        "itapeva_sp",
+        "itabera_sp"
+      ],
+      "summary": "Da consolidação rural no Bairro dos Nicácios à correção das datas de Sebastião de Paula pelo Registro Civil.",
+      "body": "No lado materno brasileiro, Joaquim Nicácio da Rocha (A-28) e Felisbina Maria de Ramos (A-29) ancoram o ramo que remete ao tradicional Bairro dos Nicácios na zona rural de Itapeva, registrado em leis municipais como 1.936/2003, 2.070/2003 e 2.702/2007.\n\nNo lado paterno, a pesquisa primária no Registro Civil de São Paulo permitiu corrigir uma divergência importante: enquanto o cartão do FamilySearch trazia 1930–1968 para Sebastião de Paula (A-4), as certidões de casamento (Itaberá, 28 mar 1953) e óbito (Itapeva, 18 mai 1982, aos 48 anos) confirmam que ele nasceu em 30 nov 1933.",
+      "citations": [
+        "src_sp_rc_1953",
+        "src_sp_rc_1982",
+        "src_itapeva_leis"
+      ]
+    }
+  ],
+  "mysteries": [
+    {
+      "id": "my_paternal_g5",
+      "personId": "A-8",
+      "personName": "José Francisco de Paula",
+      "generation": 4,
+      "branch": "Paula & Cruz",
+      "prompt": "Avançar a linhagem paterna em Itapeva e Itaberá (SP) acima dos casais da geração 5 (A-16 a A-23).",
+      "whatWouldUnlock": "Assentos de nascimento/casamento de 1880–1925 nos cartórios de Itapeva e Itaberá (incluindo confirmação do sobrenome Rodrigues em A-10 e Pinheiro Rosa/Rodrigues em A-30).",
+      "priority": "high",
+      "regionHint": "Itapeva & Itaberá, SP",
+      "eraHint": "1880–1925"
+    },
+    {
+      "id": "my_monteyro_g9",
+      "personId": "A-390",
+      "personName": "Manuel Monteyro",
+      "generation": 9,
+      "branch": "Gouveia & Nunes",
+      "prompt": "Manuel Monteyro e Joanna Maria (A-391) possuem seta de pais na árvore do FamilySearch, mas o PID está parcialmente ilegível.",
+      "whatWouldUnlock": "Ler o código PID completo no FamilySearch logado ou localizar o batismo de Joanna Maria (A-195) nos livros de Fornos no ADAVR.",
+      "priority": "high",
+      "regionHint": "Fornos, Castelo de Paiva, PT",
+      "eraHint": "c. 1720–1775"
+    },
+    {
+      "id": "my_joze_nunes",
+      "personId": "A-204",
+      "personName": "Jozé Nunes",
+      "generation": 8,
+      "branch": "Gouveia & Nunes",
+      "prompt": "Confirmar a freguesia exata de Jozé Nunes e Antônia Jo... (A-205), pais de Antônio Duarte Cerdeira.",
+      "whatWouldUnlock": "Buscar o assento de batismo ou casamento de Rita Joaquina Nunes (A-51, n. 28 set 1844) para identificar os avós paternos.",
+      "priority": "medium",
+      "regionHint": "Castelo de Paiva, Aveiro, PT",
+      "eraHint": "c. 1780–1825"
+    },
+    {
+      "id": "my_fs_bad_merge",
+      "personId": "A-446",
+      "personName": "Antonio Fernandes das Neves",
+      "generation": 9,
+      "branch": "Marques & Pereira",
+      "prompt": "Alerta de fusão incorreta no FamilySearch: perfis de 1844 em Pombal (Leiria) estão erroneamente vinculados ao casal casado em 1789 em São João do Monte.",
+      "whatWouldUnlock": "Conferir diretamente o livro paroquial de casamentos de São João do Monte (12 mai 1789) e o batismo de Joanna Fernandez Antunes (30 mar 1761).",
+      "priority": "medium",
+      "regionHint": "São João do Monte, Tondela, PT",
+      "eraHint": "1761–1800"
+    },
+    {
+      "id": "my_nicacio_g5",
+      "personId": "A-28",
+      "personName": "Joaquim Nicácio da Rocha",
+      "generation": 5,
+      "branch": "Nicácio & Pinheiro",
+      "prompt": "Conectar Joaquim Nicácio da Rocha e Felisbina Maria de Ramos aos pais brasileiros (geração 6) em Itapeva.",
+      "whatWouldUnlock": "Registro de casamento de Pedro Nicácio da Silva (A-14) e livros de notas/imóveis do Bairro dos Nicácios em Itapeva.",
+      "priority": "high",
+      "regionHint": "Itapeva, SP",
+      "eraHint": "1870–1915"
+    }
+  ],
+  "corridors": [
+    {
+      "id": "cor_fornos_gaia",
+      "fromPlaceId": "fornos_cpv",
+      "toPlaceId": "gaia_porto",
+      "fromLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "toLabel": "Santa Marinha, Vila Nova de Gaia, Porto, Portugal",
+      "fromCountry": "Portugal",
+      "toCountry": "Portugal",
+      "fromCoords": [
+        -8.2889,
+        41.0369
+      ],
+      "toCoords": [
+        -8.6174,
+        41.1336
+      ],
+      "personIds": [
+        "A-24"
+      ],
+      "earliestYear": 1884,
+      "latestYear": 1909,
+      "count": 1
+    },
+    {
+      "id": "cor_gaia_itapeva",
+      "fromPlaceId": "gaia_porto",
+      "toPlaceId": "itapeva_sp",
+      "fromLabel": "Santa Marinha, Vila Nova de Gaia, Porto, Portugal",
+      "toLabel": "Itapeva, São Paulo, Brasil",
+      "fromCountry": "Portugal",
+      "toCountry": "Brazil",
+      "fromCoords": [
+        -8.6174,
+        41.1336
+      ],
+      "toCoords": [
+        -48.8756,
+        -23.9822
+      ],
+      "personIds": [
+        "A-12",
+        "A-24"
+      ],
+      "earliestYear": 1920,
+      "latestYear": 1958,
+      "count": 2
+    },
+    {
+      "id": "cor_fornos_sjm",
+      "fromPlaceId": "fornos_cpv",
+      "toPlaceId": "sjm_aveiro",
+      "fromLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "toLabel": "São João da Madeira, Aveiro, Portugal",
+      "fromCountry": "Portugal",
+      "toCountry": "Portugal",
+      "fromCoords": [
+        -8.2889,
+        41.0369
+      ],
+      "toCoords": [
+        -8.4907,
+        40.9006
+      ],
+      "personIds": [
+        "A-25"
+      ],
+      "earliestYear": 1884,
+      "latestYear": 1974,
+      "count": 1
+    },
+    {
+      "id": "cor_baracal_itapeva",
+      "fromPlaceId": "baracal_guarda",
+      "toPlaceId": "itapeva_sp",
+      "fromLabel": "Baraçal, Celorico da Beira, Guarda, Portugal",
+      "toLabel": "Itapeva, São Paulo, Brasil",
+      "fromCountry": "Portugal",
+      "toCountry": "Brazil",
+      "fromCoords": [
+        -7.4167,
+        40.6694
+      ],
+      "toCoords": [
+        -48.8756,
+        -23.9822
+      ],
+      "personIds": [
+        "A-13"
+      ],
+      "earliestYear": 1914,
+      "latestYear": 1931,
+      "count": 1
+    },
+    {
+      "id": "cor_tondela_itapeva",
+      "fromPlaceId": "sao_joao_monte",
+      "toPlaceId": "itapeva_sp",
+      "fromLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "toLabel": "Itapeva, São Paulo, Brasil",
+      "fromCountry": "Portugal",
+      "toCountry": "Brazil",
+      "fromCoords": [
+        -8.2106,
+        40.5761
+      ],
+      "toCoords": [
+        -48.8756,
+        -23.9822
+      ],
+      "personIds": [
+        "A-27"
+      ],
+      "earliestYear": 1893,
+      "latestYear": 1977,
+      "count": 1
+    },
+    {
+      "id": "cor_macieira_tondela",
+      "fromPlaceId": "macieira_alcoba",
+      "toPlaceId": "sao_joao_monte",
+      "fromLabel": "Macieira de Alcoba, Águeda, Aveiro, Portugal",
+      "toLabel": "São João do Monte, Tondela, Viseu, Portugal",
+      "fromCountry": "Portugal",
+      "toCountry": "Portugal",
+      "fromCoords": [
+        -8.2833,
+        40.6167
+      ],
+      "toCoords": [
+        -8.2106,
+        40.5761
+      ],
+      "personIds": [
+        "A-445"
+      ],
+      "earliestYear": 1790,
+      "latestYear": 1826,
+      "count": 1
+    },
+    {
+      "id": "cor_sobrado_fornos",
+      "fromPlaceId": "sobrado_cpv",
+      "toPlaceId": "fornos_cpv",
+      "fromLabel": "Sobrado, Castelo de Paiva, Aveiro, Portugal",
+      "toLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "fromCountry": "Portugal",
+      "toCountry": "Portugal",
+      "fromCoords": [
+        -8.2719,
+        41.0442
+      ],
+      "toCoords": [
+        -8.2889,
+        41.0369
+      ],
+      "personIds": [
+        "A-49"
+      ],
+      "earliestYear": 1854,
+      "latestYear": 1877,
+      "count": 1
+    },
+    {
+      "id": "cor_sardoura_fornos",
+      "fromPlaceId": "sardoura_cpv",
+      "toPlaceId": "fornos_cpv",
+      "fromLabel": "Santa Maria de Sardoura, Castelo de Paiva, Aveiro, Portugal",
+      "toLabel": "Fornos, Castelo de Paiva, Aveiro, Portugal",
+      "fromCountry": "Portugal",
+      "toCountry": "Portugal",
+      "fromCoords": [
+        -8.3161,
+        41.0575
+      ],
+      "toCoords": [
+        -8.2889,
+        41.0369
+      ],
+      "personIds": [
+        "A-99"
+      ],
+      "earliestYear": 1820,
+      "latestYear": 1854,
+      "count": 1
+    }
+  ],
+  "stats": {
+    "totalPeople": 79,
+    "livingRedactedCount": 4,
+    "maxGeneration": 10,
+    "earliestYear": 1761,
+    "latestYear": 1982,
+    "byGeneration": {
+      "1": 1,
+      "2": 2,
+      "3": 4,
+      "4": 8,
+      "5": 16,
+      "6": 5,
+      "7": 9,
+      "8": 16,
+      "9": 10,
+      "10": 8
+    },
+    "byStatus": {
+      "living": 4,
+      "complete": 14,
+      "partial": 22,
+      "cold": 39
+    },
+    "byEpistemic": {
+      "documented": 18,
+      "candidate": 23,
+      "strongly_supported": 18,
+      "likely": 19,
+      "disputed": 1
+    },
+    "byCountry": {
+      "Brazil": 21,
+      "Portugal": 54
+    },
+    "byCentury": {
+      "1900s": 8,
+      "1800s": 12,
+      "1700s": 3
+    },
+    "placeCount": 11,
+    "eventCount": 99,
+    "sourceCount": 6,
+    "mediaCount": 11,
+    "mysteryCount": 5,
+    "storyCount": 3
+  }
+}
